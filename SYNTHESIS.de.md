@@ -1,8 +1,8 @@
 # Prüfbare Ethik · Synthese
 
-**v0.63** · [English](SYNTHESIS.md) · [Español](SYNTHESIS.es.md) · [Català](SYNTHESIS.ca.md) · [中文](SYNTHESIS.zh.md) · [Français](SYNTHESIS.fr.md) · **Deutsch** · [日本語](SYNTHESIS.ja.md)
+**v0.64** · [English](SYNTHESIS.md) · [Español](SYNTHESIS.es.md) · [Català](SYNTHESIS.ca.md) · [中文](SYNTHESIS.zh.md) · [Français](SYNTHESIS.fr.md) · **Deutsch** · [日本語](SYNTHESIS.ja.md)
 
-**Wo Logik endet und Wahl beginnt. Stand nach v0.63, 16. Dezember 2026.**
+**Wo Logik endet und Wahl beginnt. Stand nach v0.64, 21. Dezember 2026.**
 
 Miquel Rodríguez Gámez · [Autorschaft und Dank](README.de.md#autorschaft-und-dank)
 
@@ -308,6 +308,12 @@ Die Seite [Brauchen wir einen Staat?](STATE.de.md) fasst diese drei Teile in ein
 - Beurteilt man Menschen zusammen mit Maschinen, die das Sprechen durch Nachahmung gelernt haben, so spricht das Bestehen nur dann dafür, wenn Menschen öfter bestehen als die Maschinen, die nicht fühlen, und dagegen, wenn sie seltener bestehen. Der Test hilft dann zu erraten, wer ein Mensch ist. Je besser die Nachahmung, desto weniger spricht er dafür.
 - Bestehen oder Durchfallen allein ändert nichts daran, wie viel Sorgfalt geboten ist. Die Vorsicht gegenüber heutiger KI kommt daher, dass man nicht ausschließen kann, dass sie fühlt, nicht daher, dass sie gut spricht. Eine Sprache, die nicht von Fühlenden gelernt wurde, würde dagegen als Anzeichen zählen.
 
+**Wer muss seinen Standpunkt beweisen? Ausgangsoptionen, beidseitiges Risiko und Umkehrbarkeit ([v0.64](versiones/study_v64.md)):**
+- Solange Fakten offen sind, liefert die Logik nur dann eine einzige Ausgangsoption für alle Werte, wenn eine Option keine der beiden Welten verschlechtert (wie die kostenlose Vorsicht in [v0.18](versiones/estudio_v18.md)). Sobald ein Irrtum auf beiden Seiten schmerzt, ist die Wahl der Ausgangsoption eine Wertentscheidung; selbst auf einer einzigen Skala können die Begrenzung des schlimmsten Ergebnisses (Minimax) und die Begrenzung des größten vermeidbaren Fehlers (Minimax-Bedauern) auf derselben Tabelle entgegengesetzte Optionen wählen.
+- Was schon besteht, hat von sich aus kein Vorrecht: Kostete ein Wechsel nichts, ergäben beide Ausgangspunkte genau dieselben Verluste. Mit positiven Wechsel- und Rücknahmekosten bremst dieselbe Vorsicht jedoch sowohl das Schaffen von Zwangsgewalt ohne Beweis als auch das Abschaffen eines bestehenden Staates auf einen Schlag — außer dieser richtet bereits genug Schaden an oder Warten versperrt den Ausweg.
+- Einen trennbaren Bereich nach dem anderen umkehrbar zurückzunehmen schlägt sowohl das Beibehalten von allem als auch das Abschaffen auf einmal bei niedrigen Rücknahmekosten (im Minimax wie bei gleichen Gewichten) und bei mittleren Kosten (nur im Minimax, ohne dass irgendeine gewichtete Summe ihn wählt), wird bei zu hohen Kosten ausgeschlossen, überzeugt nie strikte Prioritäten und scheitert, wenn zwei Aufgaben nur zusammen wirken ([v0.60](versiones/study_v60.md)).
+- Auf den Staat angewandt ([STATE.de.md](STATE.de.md)): Unterhalb der Obergrenze ohne Zwang aus [v0.59](versiones/study_v59.md) gewinnt der Schutzstaat selbst für „nicht zwingen zuerst“; darüber lehnt „nicht zwingen zuerst“ den Zwangsstaat auch nach dem Beweis einer Lücke ab, „Schutz zuerst“ behält ihn bis zum Beweis einer Lücke von null, und wirklich auf Beweise wartet nur, wer beide Verluste gegeneinander abwägt.
+
 ## 9. Die Intuition als Hinweis
 
 Eine Intuition taugt nur dann als Hinweis auf eine Wahrheit, wenn sie dort häufiger trifft, wo diese Wahrheit gilt. Entspringt sie allein der Evolution oder Kultur, ohne der Wahrheit zu folgen, zählt sie nicht als Beleg, wie viele Menschen auch immer übereinstimmen mögen. Sie hilft nur dann weiter, wenn ihr Ursprung der Wahrheit folgt, wenn sie unabhängig von ihrem Ursprung auf die Wahrheit reagiert oder wenn unabhängige Quellen übereinstimmen — und nichts davon lässt sich allein mit weiteren Intuitionen prüfen ([v0.26](versiones/estudio_v26.md)).
@@ -331,6 +337,7 @@ Eine Intuition taugt nur dann als Hinweis auf eine Wahrheit, wenn sie dort häuf
 - Welches Ausgangsgewicht jeder Hypothese über Gott zu geben ist und wie genau „gut“ gegenüber „besser“ zu lesen ist.
 - Wie zwischen mehreren guten Optionen zu wählen ist, die gleichauf liegen oder sich nicht auf einer einzigen Skala vergleichen lassen, und wie die Verhältnismäßigkeit eines Begleitschadens ohne einheitliches Maß zu bewerten ist.
 - Wie sich die Brückenregel „niemanden zwingen, der keine Pflicht hat“ rechtfertigen lässt und was bei symmetrischen Gleichständen zu tun ist, wenn Nichthandeln Kosten verursacht.
+- Wie sich reale Umstellungs- und Rücknahmekosten schätzen lassen, wie umkehrbare lokale Rücknahmen ohne Schaden für Nachbarn gelingen und welche realen Staatsaufgaben hinreichend trennbar sind, um sie einzeln zu erproben ([v0.64](versiones/study_v64.md)).
 - Ob eine Maschine von dem sprechen kann, was sie fühlt, ohne es von Fühlenden gelernt zu haben, wie man das prüft, und ob Fühlen mehr ist, als sich auf eine bestimmte Weise zu verhalten ([v0.63](versiones/study_v63.md)).
 - Ob ein Schuldiger mehr verdient, als wiedergutzumachen, was er getan hat; wer die Schwelle für das setzt, was Pflicht ist, und wie; wer beurteilt, ob ein Schaden „innerhalb von Grenzen“ aufgehalten wird, vor allem zwischen Gesellschaften; wie sich eine wirkliche Alternative in einem Land messen lässt; und wo die Sorge für den, der nicht entscheiden kann, beginnt und endet ([v0.62](versiones/study_v62.md)).
 - Ob eine zweite Person, andere Wörterbücher (das Wikcionario etwa gibt *poder* durchaus eine Bedeutung der Erlaubnis), die Wörter, die das Register noch nicht erfasst (die Wörter für „Annahme“, das Verb „zwingen“), und die acht übrigen Sprachen die Bedeutungen anders gruppieren würden ([v0.61](versiones/study_v61.md)).

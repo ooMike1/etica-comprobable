@@ -1,8 +1,8 @@
 # Machine-Verified Ethics · Synthesis
 
-**v0.63** · **English** · [Español](SYNTHESIS.es.md) · [Català](SYNTHESIS.ca.md) · [中文](SYNTHESIS.zh.md) · [Français](SYNTHESIS.fr.md) · [Deutsch](SYNTHESIS.de.md) · [日本語](SYNTHESIS.ja.md)
+**v0.64** · **English** · [Español](SYNTHESIS.es.md) · [Català](SYNTHESIS.ca.md) · [中文](SYNTHESIS.zh.md) · [Français](SYNTHESIS.fr.md) · [Deutsch](SYNTHESIS.de.md) · [日本語](SYNTHESIS.ja.md)
 
-**Where logic ends and choice begins. Status after v0.63, December 16, 2026.**
+**Where logic ends and choice begins. Status after v0.64, December 21, 2026.**
 
 Miquel Rodríguez Gámez · [Credits](README.md#credits)
 
@@ -308,6 +308,12 @@ The page [Do We Need a State?](STATE.md) joins these three parts into one short 
 - When people are judged together with machines that learned to talk by imitation, passing counts in favor only if people pass more often than the machines that do not feel, and against if they pass less often. What the test then helps to guess is who is a person. The better the imitation, the less it says in favor.
 - Passing or failing does not, by itself, change the care that is owed. Caution toward today's AI comes from not being able to rule out that it feels, not from its talking well. Speech that was not learned from those who feel would count as a sign.
 
+**Who has to prove their case? Defaults, two-sided risk, and reversibility ([v0.64](versiones/study_v64.md)):**
+- When facts remain open, logic gives a single default for every value only if one option is no worse in either world (as in zero-cost precaution in [v0.18](versiones/estudio_v18.md)). As soon as error hurts on both sides, choosing the default is a choice of value; even on a single scale, avoiding the worst outcome (minimax) and avoiding the largest avoidable mistake (minimax regret) can pick opposite defaults on the same table.
+- What already exists has zero privilege by itself: if switching cost nothing, starting with or without an institution would give the exact same losses. With positive switching and reversal costs, however, the same caution argues against creating a compulsory power without proof and against abolishing an existing State all at once—unless the existing State causes enough ongoing harm or waiting closes the exit.
+- Testing withdrawal in one separable unit at a time with rollback beats both keeping everything and abolishing everything at once when reversal is cheap (in both minimax and equal weights) and when reversal is moderate (in minimax only, where no weighted sum picks it), is ruled out once reversal costs too much, never convinces strict priorities, and fails where functions work only together ([v0.60](versiones/study_v60.md)).
+- Applied to the State ([STATE.md](STATE.md)): below the non-coercive ceiling of [v0.59](versiones/study_v59.md), keeping a protective State wins even for «not forcing first»; above it, putting not forcing first rejects the compulsory State even after a gap is proved, putting protection first keeps it until zero gap is proved, and only someone who weighs both losses actually waits for proof.
+
 ## 9. Intuition as a clue
 
 An intuition serves as a clue to a truth only if it gets things right more often where that truth holds. If it springs solely from evolution or culture without tracking the truth, it does not count as evidence no matter how many people agree. It works only if its origin tracks the truth, if it responds to the truth apart from its origin, or if independent sources agree—and none of that is checked using only more intuitions ([v0.26](versiones/estudio_v26.md)).
@@ -331,6 +337,7 @@ An intuition serves as a clue to a truth only if it gets things right more often
 - What prior weight to assign each hypothesis about God and how exactly to read "good" vs. "better."
 - How to choose among several good options that tie or cannot be compared on a single scale, and how to weigh the proportionality of collateral harm without a single measure.
 - How to justify the bridge rule "do not force someone who owes no duty" and what to do in symmetric ties when failing to act has a cost.
+- How to estimate real transition and reversal costs, how to run reversible local withdrawals without harming neighbors, and which real public functions are separable enough to be tested one by one ([v0.64](versiones/study_v64.md)).
 - Whether a machine can talk of what it feels without having learned it from those who feel, how to check it, and whether feeling is more than behaving in a certain way ([v0.63](versiones/study_v63.md)).
 - Whether a culprit deserves anything more than repairing what they did; who sets the threshold of what is obligatory, and how; who judges that a harm is being stopped "within limits", above all between societies; how to measure a real alternative in a country; and where care for whoever cannot decide begins and ends ([v0.62](versiones/study_v62.md)).
 - Whether a second reader, other dictionaries (Wiktionary, for instance, does give *poder* a sense of permission), the words the register does not cover yet ("acceptance", the verb "to force"), and the other eight languages would group the senses differently ([v0.61](versiones/study_v61.md)).

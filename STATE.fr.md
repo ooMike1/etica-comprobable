@@ -1,14 +1,15 @@
-# Faut-il un État ? · Quand, lequel et de quelle taille
+# Faut-il un État ? · Quand, lequel, de quelle taille et que faire dans le doute
 
-**v0.60** · [English](STATE.md) · [Español](STATE.es.md) · [Català](STATE.ca.md) · [中文](STATE.zh.md) · **Français** · [Deutsch](STATE.de.md) · [日本語](STATE.ja.md)
+**v0.64** · [English](STATE.md) · [Español](STATE.es.md) · [Català](STATE.ca.md) · [中文](STATE.zh.md) · **Français** · [Deutsch](STATE.de.md) · [日本語](STATE.ja.md)
 
-**Ni la logique ni les données ne donnent un État qui soit le meilleur pour tous, mais elles montrent de quoi dépend la réponse et ce que l'on peut écarter.** Cette page réunit trois versions d'[Éthique vérifiable](README.fr.md) en une réponse courte : quand un État est nécessaire ([v0.58](versiones/study_v58.md)), lequel ([v0.59](versiones/study_v59.md)) et de quelle taille ([v0.60](versiones/study_v60.md)). Ce qui est démontré vaut dans des modèles simples : l'ordinateur vérifie que chaque conclusion découle de ses prémisses, non que les prémisses sont vraies.
+**Ni la logique ni les données ne donnent un État qui soit le meilleur pour tous, mais elles montrent de quoi dépend la réponse et ce que l'on peut écarter.** Cette page réunit quatre versions d'[Éthique vérifiable](README.fr.md) en une réponse courte : quand un État est nécessaire ([v0.58](versiones/study_v58.md)), lequel ([v0.59](versiones/study_v59.md)), de quelle taille ([v0.60](versiones/study_v60.md)) et que faire tant que les faits ne sont pas tranchés ([v0.64](versiones/study_v64.md)). Ce qui est démontré vaut dans des modèles simples : l'ordinateur vérifie que chaque conclusion découle de ses prémisses, non que les prémisses sont vraies.
 
 ## La réponse en une minute
 
 - **Quand :** si le but est que personne ne gagne à nuire à autrui, un pouvoir contraignant n'est nécessaire que là où les moyens volontaires laissent plus de victimes que les gens ne sont prêts à en accepter. Et il n'est sûr que si l'on peut le garder sous contrôle.
 - **Lequel :** cela dépend de ce qui passe en premier : ne forcer personne, protéger tout le monde ou garantir un minimum. Les trois priorités acceptent un État qui protège tout le monde tant qu'il ne faut forcer personne à le payer.
 - **De quelle taille :** aucune n'est la meilleure pour tous, sauf si tout ce qui compte veut la même. Ce que l'on peut démontrer, c'est ce qu'il faut écarter.
+- **Dans le doute :** lorsque se tromper fait mal des deux côtés, choisir l'option par défaut relève des valeurs, non de la logique. Sous le plafond sans contrainte, garder la protection l'emporte même si « ne pas forcer » passe en premier. Au-dessus, si changer et revenir en arrière a un coût, la même prudence déconseille de créer un État sans preuve et de supprimer d'un coup un État existant, et oriente vers des essais réversibles étape par étape.
 
 ## Quand un État est-il nécessaire ?
 
@@ -45,6 +46,16 @@ La « taille » recouvre au moins trois choses : les fonctions d'un État, ses d
 - **Ce que disent les données :** sur 20 questions, 5 reçoivent un oui, 5 un non et 10 dépendent des conditions. En 2024, les pays très développés ont dépensé par l'État entre 21 % et 58 % du PIB ([notre propre décompte](versiones/study_v60.md#8-the-evidence-register)). Les estimations publiées des meilleures dépenses pour la croissance vont de 10 % à 37 % ([Coayla 2021](https://ageconsearch.umn.edu/record/334655)).
 - **Ce qui est un choix :** la taille à l'intérieur de la bande. Un vote peut la choisir, mais il ne démontre pas qu'elle est la meilleure.
 
+## Que faire tant qu'on ne sait pas ?
+
+Lorsque les faits ne sont pas prouvés et que l'erreur fait mal des deux côtés, « tant que X n'est pas prouvé, faire Y par défaut » cesse d'être une règle neutre de logique.
+
+- **Ce qui est démontré :**
+  - **Sous le plafond sans contrainte** (`v0.59`), garder un État protecteur ne force personne et couvre le vide s'il existe ; c'est donc la meilleure option par défaut pour toute valeur, même si « ne pas forcer » passe en premier.
+  - **Au-dessus du plafond,** les priorités absolues n'attendent pas de preuve : qui place « ne pas forcer » en premier rejette l'État contraignant même *après* qu'un vide a été prouvé, et qui place la protection en premier le garde jusqu'à preuve qu'il n'y a aucun vide. Seul celui qui met en balance les deux pertes attend vraiment une preuve.
+  - **Point de départ et réversibilité :** si changer ne coûtait rien, ce qui existe déjà n'aurait aucun privilège. Dès que changer et corriger une erreur coûtent, la même prudence (éviter la plus grande erreur évitable) freine à la fois la création d'un pouvoir contraignant sans preuve et la suppression d'un coup d'un État existant, sauf si celui-ci cause déjà un dommage suffisant ou ferme la sortie.
+  - **Essayer étape par étape :** retirer une unité séparable à la fois avec retour arrière fait mieux que tout garder et que tout supprimer d'un coup lorsque le coût de retour est faible ou modéré, même si cela ne convainc pas les priorités absolues et échoue lorsque deux fonctions ne marchent qu'ensemble.
+
 ## Ce que l'on peut partager, quoi que l'on place en premier
 
 Ceux qui placent en premier des choses différentes peuvent s'accorder sur ceci :
@@ -76,4 +87,5 @@ L'audit de chaque version dit ce qui change sans chaque prémisse. Le [guide de 
 - **Quand :** [étude v0.58](versiones/study_v58.md) · [audit](versiones/audit_v58.md) · [démonstrations en Lean](lean/Estudio_v58.lean)
 - **Lequel :** [étude v0.59](versiones/study_v59.md) · [audit](versiones/audit_v59.md) · [démonstrations en Lean](lean/Estudio_v59.lean)
 - **De quelle taille :** [étude v0.60](versiones/study_v60.md) · [audit](versiones/audit_v60.md) · [démonstrations en Lean](lean/Estudio_v60.lean)
+- **Dans le doute :** [étude v0.64](versiones/study_v64.md) · [audit](versiones/audit_v64.md) · [démonstrations en Lean](lean/Estudio_v64.lean)
 - **Toute l'étude :** [vue d'ensemble](README.fr.md) · [synthèse](SYNTHESIS.fr.md) · [toutes les versions](versiones/README.md)

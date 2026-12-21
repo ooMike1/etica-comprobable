@@ -56,6 +56,7 @@ import Estudio_v60
 import Estudio_v61
 import Estudio_v62
 import Estudio_v63
+import Estudio_v64
 
 -- Ética comprobable · Dónde acaba la lógica y empieza la elección.
 -- Punto de entrada: reúne todas las versiones y consulta los axiomas de los resultados principales.
@@ -335,3 +336,9 @@ import Estudio_v63
 #print axioms Estudio63.superar_no_es_sentir
 #print axioms Estudio63.cuando_es_indicio
 #print axioms Estudio63.el_test_y_el_cuidado
+
+-- La opción por defecto bajo duda con riesgo en ambos lados, el punto de partida y el Estado (v0.64)
+#print axioms Estudio64.precaucion_en_dos_sentidos
+#print axioms Estudio64.punto_de_partida_y_reversion
+#print axioms Estudio64.piloto_frente_a_extremos
+#print axioms Estudio64.el_estado_ante_la_duda

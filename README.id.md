@@ -1,6 +1,6 @@
 # Etika yang Diverifikasi Komputer · Di Mana Logika Berakhir dan Pilihan Dimulai
 
-**v0.63** · [English](README.md) · [Español](README.es.md) · [Català](README.ca.md) · [中文](README.zh.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [日本語](README.ja.md) · [Português](README.pt.md) · [Русский](README.ru.md) · [हिन्दी](README.hi.md) · **Bahasa Indonesia** · [العربية](README.ar.md) · [Kiswahili](README.sw.md) · [Hausa](README.ha.md) · [አማርኛ](README.am.md)
+**v0.64** · [English](README.md) · [Español](README.es.md) · [Català](README.ca.md) · [中文](README.zh.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [日本語](README.ja.md) · [Português](README.pt.md) · [Русский](README.ru.md) · [हिन्दी](README.hi.md) · **Bahasa Indonesia** · [العربية](README.ar.md) · [Kiswahili](README.sw.md) · [Hausa](README.ha.md) · [አማርኛ](README.am.md)
 
 **Buku catatan terbuka dan peta berbahasa sederhana tentang etika dan hidup bersama: semua premis diletakkan secara terbuka, dan komputer memeriksa apa yang mengikuti dari premis itu.** Mulailah dari kesimpulan 30 detik di bawah, lalu bacalah sejauh yang Anda mau ([glosarium](#glosarium) · [etika dan agama](RELIGION.id.md); dalam bahasa Inggris: [sintesis lengkap](SYNTHESIS.md) · [apakah kita butuh negara?](STATE.md) · [semua versi](versiones/README.md)).
 
@@ -158,6 +158,7 @@ Setiap pokok mengatakan apa yang telah dibuktikan dan alasannya dalam beberapa k
   - Bahkan untuk satu tujuan, data hanya menunjuk pada satu ukuran jika di negara yang sama ukuran-ukuran di sebelahnya sudah dicoba. Apa yang belum dicoba belum pernah dilihat.
   - Jika fungsi-fungsi negara tidak saling bergantung, ada tiga hal yang bisa disingkirkan bagi semua: meninggalkan fungsi yang menolong seseorang dan tidak memaksa siapa pun, mempertahankan fungsi yang memaksa seseorang dan tidak menolong siapa pun, dan memilih satu fungsi ketika ada yang lebih baik.
   - Batas hanya pada belanja tidak membatasi kekuasaan, karena hal yang sama bisa dilakukan dengan perintah atau dengan utang.
+- **Siapa yang harus membuktikan (dalam keraguan):** ketika fakta belum terbukti dan kesalahan menyakitkan di kedua sisi, memilih opsi bawaan adalah pilihan nilai, bukan logika — bahkan menghindari hasil terburuk dan menghindari kesalahan terbesar yang bisa dicegah dapat memilih opsi berlawanan. Di bawah batas tanpa paksaan, mempertahankan perlindungan menang bahkan bagi yang menaruh «tidak memaksa» di urutan pertama. Di atasnya, apa yang sudah ada tidak punya hak istimewa dengan sendirinya, tetapi biaya perubahan dan pembalikan membuat kehati-hatian yang sama menahan pembentukan negara tanpa bukti maupun penghapusan negara yang ada sekaligus, dan mengarah pada uji bertahap yang dapat dibalik bila fungsi bisa dipisahkan.
 - **Aturan lokal dan aturan bersama:** memberi semua orang hak veto menghalangi perubahan. Pemungutan suara mayoritas bisa berputar-putar, seperti ditunjukkan Condorcet: A mengalahkan B, B mengalahkan C, dan C mengalahkan A. Dalam pemilu nyata hal itu hampir tidak pernah terjadi. Menggabungkan keputusan lokal dengan landasan bersama yang minimum mengungguli kedua ekstrem hanya dengan dua syarat: apa yang terjadi di setiap tempat sulit dilihat dari pusat, dan landasan itu lebih murah daripada kerugian yang dicegahnya.
 - **Mengawasi pengawas:** jika biaya suatu penyalahgunaan terbagi menjadi remah-remah di antara banyak orang, tidak ada yang merasa untung untuk bertindak, sedangkan segelintir yang diuntungkan justru berorganisasi. Mancur Olson menjelaskannya pada 1965. Karena itu, mengawasi harus murah. Dan pengawas independen harus punya pemilik yang berbeda, agar menguasai satu pengawas tidak membungkam semuanya.
 - **Hukum yang berlebih:** di tempat setiap orang melihat apa yang dilakukan orang lain, moral bersama bisa cukup. Denda yang lemah bahkan bisa memperburuk keadaan, karena ia mengubah pelanggaran menjadi harga yang dibayar. Dan mencoba pembaruan dalam skala kecil, dengan jalan mundur, membatasi bencana.
@@ -241,9 +242,9 @@ Inilah arti setiap kata dalam studi ini. Beberapa juga punya arti umum lain, dan
 
 ## Verifikasi
 
-- **Lean 4:** 605 teorema terbukti sepenuhnya dalam Lean 4.19.0 (dengan versi Mathlib yang tetap). Semuanya hanya bersandar pada aksioma logika standar (`propext`, `Classical.choice`, dan `Quot.sound`). [`lean/Estudio.lean`](lean/Estudio.lean) mengumpulkan 196 hasil utama.
-- **Python:** 60 program (hanya dengan pustaka standar) yang memeriksa setiap model terbatas kasus demi kasus.
-- **Catatan:** dalam pemeriksaan terakhir, ke-126 perintah selesai tanpa galat ([catatan](versiones/results_v63.txt)).
+- **Lean 4:** 609 teorema terbukti sepenuhnya dalam Lean 4.19.0 (dengan versi Mathlib yang tetap). Semuanya hanya bersandar pada aksioma logika standar (`propext`, `Classical.choice`, dan `Quot.sound`). [`lean/Estudio.lean`](lean/Estudio.lean) mengumpulkan 200 hasil utama.
+- **Python:** 61 program (hanya dengan pustaka standar) yang memeriksa setiap model terbatas kasus demi kasus.
+- **Catatan:** dalam pemeriksaan terakhir, ke-128 perintah selesai tanpa galat ([catatan](versiones/results_v64.txt)).
 
 Untuk mengulanginya, setelah memasang [elan](https://lean-lang.org/install/manual/):
 

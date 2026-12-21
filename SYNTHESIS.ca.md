@@ -1,8 +1,8 @@
 # Ètica comprovable · Síntesi
 
-**v0.63** · [English](SYNTHESIS.md) · [Español](SYNTHESIS.es.md) · **Català** · [中文](SYNTHESIS.zh.md) · [Français](SYNTHESIS.fr.md) · [Deutsch](SYNTHESIS.de.md) · [日本語](SYNTHESIS.ja.md)
+**v0.64** · [English](SYNTHESIS.md) · [Español](SYNTHESIS.es.md) · **Català** · [中文](SYNTHESIS.zh.md) · [Français](SYNTHESIS.fr.md) · [Deutsch](SYNTHESIS.de.md) · [日本語](SYNTHESIS.ja.md)
 
-**On acaba la lògica i comença l'elecció. Estat després de la v0.63, 16 de desembre de 2026.**
+**On acaba la lògica i comença l'elecció. Estat després de la v0.64, 21 de desembre de 2026.**
 
 Miquel Rodríguez Gámez · [Crèdits](README.ca.md#crèdits)
 
@@ -308,6 +308,12 @@ La pàgina [Cal un Estat?](STATE.ca.md) uneix aquestes tres parts en una respost
 - Si es jutgen alhora persones i màquines que van aprendre a parlar per imitació, superar-la compta a favor només si les persones la superen més sovint que les màquines que no senten, i en contra si la superen menys. El que aleshores ajuda a endevinar és qui és una persona. Com millor és la imitació, menys diu a favor.
 - Superar-la o suspendre-la no canvia, per si sol, la cura que es deu. La prudència davant la IA actual ve de no poder descartar que senti, no de que parli bé. Una parla que no s'hagués après dels qui senten sí que comptaria com a senyal.
 
+**A qui li toca demostrar la seva postura? L'opció per defecte quan equivocar-se fa mal als dos costats ([v0.64](versiones/study_v64.md)):**
+- Quan els fets continuen oberts, la lògica dona una sola opció per defecte per a tots els valors només si una opció no empitjora cap dels dos mons (com la precaució sense cost de la [v0.18](versiones/estudio_v18.md)). Tan bon punt equivocar-se fa mal als dos costats, triar l'opció de partida és una elecció de valor; fins i tot en una sola escala, evitar el pitjor resultat i evitar l'error evitable més gran poden triar opcions oposades a la mateixa taula.
+- El que ja existeix no té cap privilegi per si sol: si canviar no costés res, partir amb o sense una institució donaria les mateixes pèrdues. Amb costos positius de canvi i de marxa enrere, en canvi, la mateixa prudència frena tant crear un poder obligatori sense proves com eliminar de cop un Estat que ja existeix, llevat que ja causi un dany prou gran o esperar tanqui la sortida.
+- Provar de retirar una unitat separable cada cop amb marxa enrere supera tant mantenir-ho tot com eliminar-ho de cop quan fer marxa enrere és barat (tant en el pitjor cas com amb pesos iguals) i quan és moderat (només en el pitjor cas, sense que la triï cap suma ponderada), queda descartat si fer marxa enrere costa massa, mai convenç les prioritats absolutes i falla quan dues funcions només serveixen juntes ([v0.60](versiones/study_v60.md)).
+- Aplicat a l'Estat ([STATE.ca.md](STATE.ca.md)): per sota del sostre sense força de la [v0.59](versiones/study_v59.md), mantenir un Estat protector guanya fins i tot si «no forçar» va primer; per sobre, posar no forçar primer rebutja l'Estat obligatori fins i tot després de provar-se un buit, posar protegir primer el manté fins a provar-se buit zero, i només espera proves qui sospesa totes dues pèrdues entre si.
+
 ## 9. La intuïció com a indici
 
 Una intuïció només serveix com a pista d'una veritat si encerta més allà on aquesta veritat es compleix. Si brolla només de l'evolució o la cultura sense seguir la veritat, no compta com a prova per molta gent que coincideixi. Només serveix si el seu origen segueix la veritat, si hi respon a part del seu origen o si coincideixen fonts independents —i res d'això es comprova fent servir només més intuïcions ([v0.26](versiones/estudio_v26.md)).
@@ -331,6 +337,7 @@ Una intuïció només serveix com a pista d'una veritat si encerta més allà on
 - Quin pes inicial donar a cada hipòtesi sobre Déu i com llegir exactament «bo» davant «millor».
 - Com triar entre diverses opcions bones que empaten o no es deixen comparar en una sola escala, i com valorar la proporcionalitat d'un dany col·lateral sense una mesura única.
 - Com justificar la regla pont de «no forçar qui no té deure» i què fer en empats simètrics quan no actuar té cost.
+- Com estimar costos reals de canvi i marxa enrere, com fer retirades locals reversibles sense fer mal a veïns i quines funcions públiques reals són prou separables per provar-se una a una ([v0.64](versiones/study_v64.md)).
 - Si una màquina pot parlar del que sent sense haver-ho après dels qui senten, com comprovar-ho, i si sentir és alguna cosa més que comportar-se d'una certa manera ([v0.63](versiones/study_v63.md)).
 - Si un culpable mereix res més que reparar el que va fer; qui fixa el llindar del que és obligatori, i com; qui jutja que un dany es frena «dins d'uns límits», sobretot entre societats; com mesurar una alternativa real en un país; i on comença i on acaba la cura de qui no pot decidir ([v0.62](versiones/study_v62.md)).
 - Si una altra persona, altres diccionaris (el Wikcionario, per exemple, sí que dona a *poder* un sentit de permís), les paraules que el registre encara no cobreix («acceptació», el verb «forçar») i les altres vuit llengües agruparien els sentits d'una altra manera ([v0.61](versiones/study_v61.md)).

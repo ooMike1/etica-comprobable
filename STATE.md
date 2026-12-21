@@ -1,14 +1,15 @@
-# Do We Need a State? · When, Which One, and What Size
+# Do We Need a State? · When, Which One, What Size, and What to Do Under Doubt
 
-**v0.60** · **English** · [Español](STATE.es.md) · [Català](STATE.ca.md) · [中文](STATE.zh.md) · [Français](STATE.fr.md) · [Deutsch](STATE.de.md) · [日本語](STATE.ja.md)
+**v0.64** · **English** · [Español](STATE.es.md) · [Català](STATE.ca.md) · [中文](STATE.zh.md) · [Français](STATE.fr.md) · [Deutsch](STATE.de.md) · [日本語](STATE.ja.md)
 
-**Neither logic nor data give a State that is the best for everyone, but they do show what the answer depends on and what can be ruled out.** This page joins three releases of [Machine-Verified Ethics](README.md) into one short answer: when a State is needed ([v0.58](versiones/study_v58.md)), which one ([v0.59](versiones/study_v59.md)), and what size ([v0.60](versiones/study_v60.md)). What is proved holds within simple models: the computer checks that each conclusion follows from its premises, not that the premises are true.
+**Neither logic nor data give a State that is the best for everyone, but they do show what the answer depends on and what can be ruled out.** This page joins four releases of [Machine-Verified Ethics](README.md) into one short answer: when a State is needed ([v0.58](versiones/study_v58.md)), which one ([v0.59](versiones/study_v59.md)), what size ([v0.60](versiones/study_v60.md)), and what to do while the facts are unsettled ([v0.64](versiones/study_v64.md)). What is proved holds within simple models: the computer checks that each conclusion follows from its premises, not that the premises are true.
 
 ## The answer in one minute
 
 - **When:** if the goal is that nobody gains by harming another, compulsory power is needed only where voluntary means leave more victims than people are willing to accept. And it is safe only if it can be kept under control.
 - **Which:** it depends on what comes first: not forcing anyone, protecting everyone, or guaranteeing a minimum. All three accept a State that protects everyone as long as nobody has to be forced to pay for it.
 - **What size:** none is the best for everyone, unless everything that counts wants the same one. What can be proved is what to rule out.
+- **Under doubt:** when getting it wrong hurts on both sides, choosing the default is a choice of value, not logic. Below the non-coercive ceiling, keeping protection wins even for «not forcing first». Above it, positive switching costs make the same caution oppose creating a State without proof and oppose abolishing an existing one all at once, pointing instead toward reversible step-by-step tests.
 
 ## When is a State needed?
 
@@ -45,6 +46,16 @@ Three are compared. The **voluntary** one is paid for only by those who want to.
 - **What the data say:** of 20 questions, 5 are answered yes, 5 no, and 10 depend on conditions. In 2024, highly developed countries spent between 21% and 58% of GDP through the State ([own count](versiones/study_v60.md#8-the-evidence-register)). Published estimates of the best spending for growth go from 10% to 37% ([Coayla 2021](https://ageconsearch.umn.edu/record/334655)).
 - **What is a choice:** the size inside the band. A vote can choose it, but it does not prove that it is the best one.
 
+## What to do while we do not know?
+
+When facts are not proved and error hurts on both sides, «until X is proved, default to Y» is no longer a neutral rule of proof.
+
+- **What is proved:**
+  - **Below the non-coercive ceiling** (`v0.59`), keeping a protective State forces nobody and covers any gap that may exist, so it is the best default for every value—including putting «not forcing» first.
+  - **Above the ceiling,** strict priorities do not wait for proof: whoever puts not forcing first rejects the compulsory State even *after* a gap is proved, and whoever puts protection first keeps it until zero gap is proved. Only someone who weighs both losses against each other actually waits for proof.
+  - **Starting point and reversal:** if switching cost nothing, what already exists would have zero privilege. With positive switching and reversal costs, the exact same caution (avoiding the largest avoidable mistake) argues against creating compulsory power without proof and against abolishing an existing State all at once—unless the existing State is already doing enough harm or closing the exit.
+  - **Testing step by step:** withdrawing one separable unit at a time with rollback beats both keeping everything and abolishing everything at once under cheap or moderate reversal costs, though it never convinces strict priorities and fails where functions work only together.
+
 ## What can be shared, whatever comes first
 
 People who put different things first can still agree on this:
@@ -76,4 +87,5 @@ The audit of each release says what changes without each premise. The [contribut
 - **When:** [v0.58 study](versiones/study_v58.md) · [audit](versiones/audit_v58.md) · [Lean proofs](lean/Estudio_v58.lean)
 - **Which:** [v0.59 study](versiones/study_v59.md) · [audit](versiones/audit_v59.md) · [Lean proofs](lean/Estudio_v59.lean)
 - **What size:** [v0.60 study](versiones/study_v60.md) · [audit](versiones/audit_v60.md) · [Lean proofs](lean/Estudio_v60.lean)
+- **Under doubt:** [v0.64 study](versiones/study_v64.md) · [audit](versiones/audit_v64.md) · [Lean proofs](lean/Estudio_v64.lean)
 - **The whole study:** [overview](README.md) · [synthesis](SYNTHESIS.md) · [all releases](versiones/README.md)

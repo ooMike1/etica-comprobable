@@ -1,6 +1,6 @@
 # Ètica comprovable · On acaba la lògica i comença l'elecció
 
-**v0.63** · [English](README.md) · [Español](README.es.md) · **Català** · [中文](README.zh.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [日本語](README.ja.md) · [Português](README.pt.md) · [Русский](README.ru.md) · [हिन्दी](README.hi.md) · [Bahasa Indonesia](README.id.md) · [العربية](README.ar.md) · [Kiswahili](README.sw.md) · [Hausa](README.ha.md) · [አማርኛ](README.am.md)
+**v0.64** · [English](README.md) · [Español](README.es.md) · **Català** · [中文](README.zh.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [日本語](README.ja.md) · [Português](README.pt.md) · [Русский](README.ru.md) · [हिन्दी](README.hi.md) · [Bahasa Indonesia](README.id.md) · [العربية](README.ar.md) · [Kiswahili](README.sw.md) · [Hausa](README.ha.md) · [አማርኛ](README.am.md)
 
 **Quadern obert i mapa en llenguatge clar sobre ètica i convivència: tots els supòsits són a la vista i un ordinador comprova què se'n segueix.** Comença per la conclusió en 30 segons i continua llegint fins on vulguis ([glossari](#glossari) · [síntesi completa](SYNTHESIS.ca.md) · [cal un Estat?](STATE.ca.md) · [ètica i religió](RELIGION.ca.md) · [tots els lliuraments](versiones/README.md)).
 
@@ -156,6 +156,7 @@ Cada punt diu què s'ha demostrat i la raó en poques paraules. Tot val dins de 
   - Les dades només assenyalen una mida, fins i tot per a un sol fi, si en el mateix país es van provar les mides contigües. El que no s'ha provat no s'ha vist.
   - Si les funcions de l'Estat no depenen les unes de les altres, hi ha tres coses que es poden descartar per a tothom: deixar fora una que ajuda algú i no força ningú, mantenir-ne una que força algú i no ajuda ningú, i triar-ne una quan n'hi ha una altra de millor.
   - Un límit només a la despesa no limita el poder, perquè el mateix es pot fer amb ordres o amb deute.
+- **A qui li toca demostrar (davant del dubte):** quan els fets no estan provats i equivocar-se fa mal als dos costats, triar l'opció de partida és una elecció de valor, no de lògica: fins i tot evitar el pitjor resultat i evitar l'error evitable més gran poden triar opcions oposades. Per sota del sostre sense força, mantenir la protecció guanya fins i tot per a qui posa «no forçar» primer. Per sobre, el que ja existeix no té cap privilegi per si sol, però quan canviar i fer marxa enrere tenen cost, la mateixa prudència frena tant crear un Estat sense proves com eliminar-lo de cop si ja existeix, i apunta a proves pas a pas amb marxa enrere on les funcions es puguin separar.
 - **Regles locals i regles comunes:** donar a tothom dret de veto bloqueja els canvis. Votar per majoria pot fer voltes en cercle, com va mostrar Condorcet: A guanya B, B guanya C i C guanya A. En eleccions reals gairebé mai no passa. Combinar decisions locals amb un sòl comú mínim supera els dos extrems només amb dues condicions: que des del centre costi veure el que passa a cada lloc i que el sòl costi menys que el dany que evita.
 - **Vigilar el vigilant:** si el cost d'un abús es reparteix en engrunes entre molta gent, a ningú no li compensa actuar, mentre que els pocs que hi guanyen sí que s'organitzen. Ho va explicar Mancur Olson el 1965. Per això vigilar ha de sortir barat. I els vigilants independents han de tenir propietaris diferents, perquè controlar-ne un no els faci callar tots.
 - **Lleis que sobren:** on cadascú veu el que fan els altres, la moral compartida pot bastar. Una multa fluixa fins i tot pot empitjorar les coses, perquè converteix la falta en un preu que es paga. I provar les reformes en petit, amb marxa enrere, limita els desastres.
@@ -239,9 +240,9 @@ Això és el que vol dir cada paraula en aquest estudi. Algunes tenen a més alt
 
 ## Comprovació
 
-- **Lean 4:** 605 teoremes demostrats per complet en Lean 4.19.0 (amb una versió fixa de Mathlib). Es recolzen només en axiomes lògics estàndard (`propext`, `Classical.choice` i `Quot.sound`). [`lean/Estudio.lean`](lean/Estudio.lean) reuneix els 196 resultats principals.
-- **Python:** 60 programes (només amb la biblioteca estàndard) que comproven cada model finit cas per cas.
-- **Registre:** en l'última comprovació, les 126 ordres van acabar sense errors ([registre](versiones/results_v63.txt)).
+- **Lean 4:** 609 teoremes demostrats per complet en Lean 4.19.0 (amb una versió fixa de Mathlib). Es recolzen només en axiomes lògics estàndard (`propext`, `Classical.choice` i `Quot.sound`). [`lean/Estudio.lean`](lean/Estudio.lean) reuneix els 200 resultats principals.
+- **Python:** 61 programes (només amb la biblioteca estàndard) que comproven cada model finit cas per cas.
+- **Registre:** en l'última comprovació, les 128 ordres van acabar sense errors ([registre](versiones/results_v64.txt)).
 
 Per repetir-la, amb [elan](https://lean-lang.org/install/manual/) instal·lat:
 

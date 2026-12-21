@@ -1,8 +1,8 @@
 # Ética comprobable · Síntesis
 
-**v0.63** · [English](SYNTHESIS.md) · **Español** · [Català](SYNTHESIS.ca.md) · [中文](SYNTHESIS.zh.md) · [Français](SYNTHESIS.fr.md) · [Deutsch](SYNTHESIS.de.md) · [日本語](SYNTHESIS.ja.md)
+**v0.64** · [English](SYNTHESIS.md) · **Español** · [Català](SYNTHESIS.ca.md) · [中文](SYNTHESIS.zh.md) · [Français](SYNTHESIS.fr.md) · [Deutsch](SYNTHESIS.de.md) · [日本語](SYNTHESIS.ja.md)
 
-**Dónde acaba la lógica y empieza la elección. Estado tras la v0.63, 16 de diciembre de 2026.**
+**Dónde acaba la lógica y empieza la elección. Estado tras la v0.64, 21 de diciembre de 2026.**
 
 Miquel Rodríguez Gámez · [Créditos](README.es.md#créditos)
 
@@ -308,6 +308,12 @@ La página [¿Hace falta un Estado?](STATE.es.md) une estas tres partes en una r
 - Si se juzga a la vez a personas y a máquinas que aprendieron a hablar por imitación, superarla cuenta a favor solo si las personas la superan más a menudo que las máquinas que no sienten, y en contra si la superan menos. Lo que entonces ayuda a adivinar es quién es una persona. Cuanto mejor es la imitación, menos dice a favor.
 - Superarla o suspenderla no cambia, por sí solo, el cuidado que se debe. La prudencia ante la IA actual viene de no poder descartar que sienta, no de que hable bien. Un habla que no se hubiera aprendido de quienes sienten sí contaría como señal.
 
+**¿A quién le toca demostrar su postura? La opción por defecto cuando equivocarse duele en ambos lados ([v0.64](versiones/study_v64.md)):**
+- Cuando los hechos siguen abiertos, la lógica da una sola opción por defecto para todos los valores sólo si una opción no empeora ninguno de los dos mundos (como la precaución sin coste de la [v0.18](versiones/estudio_v18.md)). En cuanto equivocarse duele en los dos lados, elegir la opción de partida es una elección de valor; incluso en una sola escala, evitar el peor resultado y evitar el mayor error evitable pueden elegir opciones opuestas en la misma tabla.
+- Lo que ya existe no tiene privilegio alguno por sí solo: si cambiar no costara nada, partir con o sin una institución daría las mismas pérdidas. Con costes positivos de cambio y de marcha atrás, en cambio, la misma prudencia frena tanto crear un poder obligatorio sin pruebas como eliminar de golpe un Estado que ya existe, salvo que cause ya un daño suficiente o esperar cierre la salida.
+- Probar a retirar una unidad separable cada vez con marcha atrás supera tanto a mantenerlo todo como a eliminarlo de golpe cuando dar marcha atrás es barato (tanto en el peor caso como con pesos iguales) y cuando es moderado (sólo en el peor caso, sin que lo elija ninguna suma ponderada), queda descartado si dar marcha atrás cuesta demasiado, nunca convence a las prioridades absolutas y falla cuando dos funciones sólo sirven juntas ([v0.60](versiones/study_v60.md)).
+- Aplicado al Estado ([STATE.es.md](STATE.es.md)): por debajo del techo sin fuerza de la [v0.59](versiones/study_v59.md), mantener un Estado protector gana incluso si «no forzar» va primero; por encima, poner no forzar primero rechaza el Estado obligatorio incluso después de probarse un hueco, poner proteger primero lo mantiene hasta probarse hueco cero, y sólo espera pruebas quien sopesa ambas pérdidas entre sí.
+
 ## 9. La intuición como indicio
 
 Una intuición sólo sirve como pista de una verdad si acierta más donde esa verdad se cumple. Si brota sólo de la evolución o la cultura sin seguir la verdad, no cuenta como prueba por mucha gente que coincida. Sólo sirve si su origen sigue la verdad, si responde a ella aparte de su origen o si coinciden fuentes independientes —y nada de eso se comprueba usando sólo más intuiciones ([v0.26](versiones/estudio_v26.md)).
@@ -331,6 +337,7 @@ Una intuición sólo sirve como pista de una verdad si acierta más donde esa ve
 - Qué peso inicial dar a cada hipótesis sobre Dios y cómo leer exactamente «bueno» frente a «mejor».
 - Cómo elegir entre varias opciones buenas que empatan o no se dejan comparar en una sola escala, y cómo valorar la proporcionalidad de un daño colateral sin una medida única.
 - Cómo justificar la regla puente de «no forzar a quien no debe» y qué hacer en empates simétricos cuando no actuar tiene coste.
+- Cómo estimar costes reales de cambio y marcha atrás, cómo hacer retiradas locales reversibles sin dañar a vecinos y qué funciones públicas reales son lo bastante separables como para probarse una a una ([v0.64](versiones/study_v64.md)).
 - Si una máquina puede hablar de lo que siente sin haberlo aprendido de quienes sienten, cómo comprobarlo, y si sentir es algo más que comportarse de cierta manera ([v0.63](versiones/study_v63.md)).
 - Si un culpable merece algo más que reparar lo que hizo; quién fija el umbral de lo obligatorio, y cómo; quién juzga que un daño se frena «dentro de límites», sobre todo entre sociedades; cómo medir una alternativa real en un país; y dónde empieza y acaba el cuidado de quien no puede decidir ([v0.62](versiones/study_v62.md)).
 - Si otra persona, otros diccionarios (el Wikcionario, por ejemplo, sí da a *poder* un sentido de permiso), las palabras que el registro aún no cubre («aceptación», el verbo «forzar») y los otros ocho idiomas agruparían los sentidos de otro modo ([v0.61](versiones/study_v61.md)).

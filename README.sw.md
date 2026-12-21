@@ -1,6 +1,6 @@
 # Maadili Yanayothibitishwa na Kompyuta · Mahali Mantiki Inapoishia na Uchaguzi Unapoanza
 
-**v0.63** · [English](README.md) · [Español](README.es.md) · [Català](README.ca.md) · [中文](README.zh.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [日本語](README.ja.md) · [Português](README.pt.md) · [Русский](README.ru.md) · [हिन्दी](README.hi.md) · [Bahasa Indonesia](README.id.md) · [العربية](README.ar.md) · **Kiswahili** · [Hausa](README.ha.md) · [አማርኛ](README.am.md)
+**v0.64** · [English](README.md) · [Español](README.es.md) · [Català](README.ca.md) · [中文](README.zh.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [日本語](README.ja.md) · [Português](README.pt.md) · [Русский](README.ru.md) · [हिन्दी](README.hi.md) · [Bahasa Indonesia](README.id.md) · [العربية](README.ar.md) · **Kiswahili** · [Hausa](README.ha.md) · [አማርኛ](README.am.md)
 
 **Daftari lililo wazi na ramani kwa lugha rahisi kuhusu maadili na kuishi pamoja: dhana zote zinaonekana, na kompyuta inakagua kinachofuata kutoka kwazo.** Anza na hitimisho la sekunde 30 hapa chini, kisha endelea kusoma kadiri unavyotaka ([faharasa ya maneno](#faharasa-ya-maneno) · [maadili na dini](RELIGION.sw.md); kwa Kiingereza: [muhtasari kamili](SYNTHESIS.md) · [je, tunahitaji dola?](STATE.md) · [matoleo yote](versiones/README.md)).
 
@@ -158,6 +158,7 @@ Kila kipengele kinasema nini kimethibitishwa na sababu yake kwa maneno machache.
   - Takwimu zinaelekeza kwenye ukubwa mmoja, hata kwa lengo moja, ikiwa tu ukubwa wa jirani ulijaribiwa katika nchi ileile. Ambacho hakijajaribiwa hakijaonekana.
   - Ikiwa kazi za dola hazitegemeani, mambo matatu yanaweza kukataliwa kwa wote: kuacha kazi inayomsaidia mtu na isiyomlazimisha yeyote, kudumisha kazi inayomlazimisha mtu na isiyomsaidia yeyote, na kuchagua kazi wakati kuna iliyo bora zaidi.
   - Kikomo kwa matumizi peke yake hakiwekei mamlaka mipaka, kwa sababu jambo lilelile linaweza kufanywa kwa amri au kwa deni.
+- **Nani anapaswa kuthibitisha (katika shaka):** wakati ukweli haujathibitishwa na kukosea kunaumiza pande zote mbili, kuchagua chaguo la awali ni uamuzi wa maadili, si mantiki — hata kuepuka matokeo mabaya zaidi na kuepuka kosa kubwa linaloweza kuepukika huweza kuchagua chaguo zinazopingana. Chini ya ukomo usio na kulazimisha, kudumisha ulinzi hushinda hata kwa yule anayeweka «kutolazimisha» mbele. Juu yake, kinachokuwepo tayari hakina upendeleo wake wenyewe, lakini gharama za kubadili na kurejea nyuma hufanya tahadhari ileile izuie kuanzisha dola bila ushahidi na izuie kuifuta dola iliyopo mara moja, ikielekeza kwenye majaribio ya hatua kwa hatua yanayoweza kurudishwa nyuma pale kazi zinapoweza kutenganishwa.
 - **Kanuni za mahali na kanuni za pamoja:** kumpa kila mtu kura ya turufu huzuia mabadiliko. Kupiga kura kwa wingi kunaweza kuzunguka bila mwisho, kama Condorcet alivyoonyesha: A anamshinda B, B anamshinda C, na C anamshinda A. Katika chaguzi halisi hilo karibu kamwe halitokei. Kuunganisha maamuzi ya mahali na kiwango cha chini cha pamoja hushinda pande zote mbili za mwisho kwa masharti mawili tu: kuwa ni vigumu kuona kutoka kituoni kinachotokea kila mahali, na kuwa kiwango hicho kinagharimu kidogo kuliko madhara kinayoyazuia.
 - **Kumwangalia mlinzi:** gharama ya matumizi mabaya ikigawanyika kama makombo kwa watu wengi, hakuna anayeona faida ya kuchukua hatua, huku wachache wanaonufaika wakijipanga. Mancur Olson alilieleza hilo mwaka 1965. Kwa hiyo kuangalia lazima kuwe nafuu. Na walinzi huru lazima wawe na wamiliki tofauti, ili kumdhibiti mmoja kusiwanyamazishe wote.
 - **Sheria zisizo za lazima:** pale ambapo kila mtu anaona wengine wanafanya nini, maadili ya pamoja yanaweza kutosha. Faini dhaifu inaweza hata kuharibu mambo zaidi, kwa sababu inaligeuza kosa kuwa bei ya kulipa. Na kujaribu mageuzi kwa kiwango kidogo, kukiwa na njia ya kurudi, hupunguza maafa.
@@ -241,9 +242,9 @@ Hii ndiyo maana ya kila neno katika utafiti huu. Baadhi yana pia maana nyingine 
 
 ## Uthibitishaji
 
-- **Lean 4:** nadharia 605 zilizothibitishwa kikamilifu katika Lean 4.19.0 (pamoja na toleo lililowekwa la Mathlib). Zinategemea tu misingi ya kawaida ya kimantiki (`propext`, `Classical.choice` na `Quot.sound`). [`lean/Estudio.lean`](lean/Estudio.lean) inakusanya matokeo makuu 196.
-- **Python:** programu 60 (maktaba ya kawaida pekee) zinazopima kila kielelezo chenye kikomo, hali moja baada ya nyingine.
-- **Kumbukumbu:** katika ukaguzi wa mwisho, amri zote 126 zilikamilika bila makosa ([kumbukumbu](versiones/results_v63.txt)).
+- **Lean 4:** nadharia 609 zilizothibitishwa kikamilifu katika Lean 4.19.0 (pamoja na toleo lililowekwa la Mathlib). Zinategemea tu misingi ya kawaida ya kimantiki (`propext`, `Classical.choice` na `Quot.sound`). [`lean/Estudio.lean`](lean/Estudio.lean) inakusanya matokeo makuu 200.
+- **Python:** programu 61 (maktaba ya kawaida pekee) zinazopima kila kielelezo chenye kikomo, hali moja baada ya nyingine.
+- **Kumbukumbu:** katika ukaguzi wa mwisho, amri zote 128 zilikamilika bila makosa ([kumbukumbu](versiones/results_v64.txt)).
 
 Ili kuurudia, ukiwa umesakinisha [elan](https://lean-lang.org/install/manual/):
 

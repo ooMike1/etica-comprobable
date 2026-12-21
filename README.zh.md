@@ -1,6 +1,6 @@
 # 可验证伦理学 · 逻辑止于何处，选择始于何方
 
-**v0.63** · [English](README.md) · [Español](README.es.md) · [Català](README.ca.md) · **中文** · [Français](README.fr.md) · [Deutsch](README.de.md) · [日本語](README.ja.md) · [Português](README.pt.md) · [Русский](README.ru.md) · [हिन्दी](README.hi.md) · [Bahasa Indonesia](README.id.md) · [العربية](README.ar.md) · [Kiswahili](README.sw.md) · [Hausa](README.ha.md) · [አማርኛ](README.am.md)
+**v0.64** · [English](README.md) · [Español](README.es.md) · [Català](README.ca.md) · **中文** · [Français](README.fr.md) · [Deutsch](README.de.md) · [日本語](README.ja.md) · [Português](README.pt.md) · [Русский](README.ru.md) · [हिन्दी](README.hi.md) · [Bahasa Indonesia](README.id.md) · [العربية](README.ar.md) · [Kiswahili](README.sw.md) · [Hausa](README.ha.md) · [አማርኛ](README.am.md)
 
 **一本公开的笔记，也是一张用日常语言写成的地图，讨论伦理与共同生活：所有前提都摆在明处，由计算机检查从中能推出什么。** 先看下面的 30 秒结论，再按兴趣往下读（[词汇表](#词汇表) · [完整综述](SYNTHESIS.zh.md) · [我们需要国家吗？](STATE.zh.md) · [伦理与宗教](RELIGION.zh.md) · [全部版本](versiones/README.md)）。
 
@@ -156,6 +156,7 @@
   - 即使只看一个目标，也只有在同一个国家里试过相邻的规模，数据才会指向唯一的规模。没有试过的，就是没有人见过的。
   - 如果国家的各项职能互不依赖，有三件事对所有人来说都可以排除：放弃一项帮助了某人又不强迫任何人的职能；保留一项强迫了某人又不帮助任何人的职能；在有更好的职能时仍选较差的。
   - 只限制开支并不能限制权力，因为同样的事可以靠命令或债务来做。
+- **存疑时谁该先举证：** 当事实尚未证明且向两边弄错都会带来伤害时，选择默认方案是价值选择，而不是逻辑推论——就连避免最坏结果与避免最大可避免失误，也可能选出相反的默认项。在不强迫任何人的上限以下，保留保护甚至胜过“不强迫优先”。在上限以上，现有安排本身没有任何特权，但只要转换和撤回有成本，同样的谨慎既反对无证明地建立国家，也反对一下子废除现有国家，而是指向在可分离职能上做可逆的逐步试验。
 - **地方规则与共同规则：** 给每个人否决权会堵住改变。多数表决可能原地打转，正如孔多塞所说明的：甲胜乙，乙胜丙，丙又胜甲。在真实的选举中，这几乎从不发生。把地方决定与最低限度的共同底线结合起来，只有在两个条件下才胜过两个极端：从中心难以看清各地的情况，而且这道底线的代价小于它所避免的伤害。
 - **监督监督者：** 如果一次滥用的代价像碎屑一样分摊给许多人，那么谁都不值得站出来，而得利的少数人却会组织起来。曼瑟尔·奥尔森在 1965 年解释了这一点。所以监督必须便宜。而独立的监督者必须有不同的所有者，这样控制了其中一个，也不会让所有人都沉默。
 - **多余的法律：** 在彼此都看得见的地方，共同的道德可能就够了。一笔轻微的罚款甚至会让事情变糟，因为它把过错变成了一个付得起的价钱。先在小范围内试行改革，并留好退路，可以限制灾难。
@@ -239,9 +240,9 @@
 
 ## 验证情况
 
-- **Lean 4：** 605 个定理在 Lean 4.19.0 中得到完整证明（使用固定版本的 Mathlib）。它们只依赖标准的逻辑公理（`propext`、`Classical.choice` 和 `Quot.sound`）。[`lean/Estudio.lean`](lean/Estudio.lean) 汇集了 196 个主要结果。
-- **Python：** 60 个程序（只用标准库），逐一检查每个有限模型的各种情形。
-- **日志：** 在最近一次检查中，全部 126 条命令都顺利完成，没有错误（[日志](versiones/results_v63.txt)）。
+- **Lean 4：** 609 个定理在 Lean 4.19.0 中得到完整证明（使用固定版本的 Mathlib）。它们只依赖标准的逻辑公理（`propext`、`Classical.choice` 和 `Quot.sound`）。[`lean/Estudio.lean`](lean/Estudio.lean) 汇集了 200 个主要结果。
+- **Python：** 61 个程序（只用标准库），逐一检查每个有限模型的各种情形。
+- **日志：** 在最近一次检查中，全部 128 条命令都顺利完成，没有错误（[日志](versiones/results_v64.txt)）。
 
 在安装 [elan](https://lean-lang.org/install/manual/) 后，可按如下命令复现：
 

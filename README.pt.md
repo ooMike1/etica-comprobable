@@ -1,6 +1,6 @@
 # Ética Verificada por Computador · Onde a Lógica Termina e a Escolha Começa
 
-**v0.63** · [English](README.md) · [Español](README.es.md) · [Català](README.ca.md) · [中文](README.zh.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [日本語](README.ja.md) · **Português** · [Русский](README.ru.md) · [हिन्दी](README.hi.md) · [Bahasa Indonesia](README.id.md) · [العربية](README.ar.md) · [Kiswahili](README.sw.md) · [Hausa](README.ha.md) · [አማርኛ](README.am.md)
+**v0.64** · [English](README.md) · [Español](README.es.md) · [Català](README.ca.md) · [中文](README.zh.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [日本語](README.ja.md) · **Português** · [Русский](README.ru.md) · [हिन्दी](README.hi.md) · [Bahasa Indonesia](README.id.md) · [العربية](README.ar.md) · [Kiswahili](README.sw.md) · [Hausa](README.ha.md) · [አማርኛ](README.am.md)
 
 **Um caderno aberto e um mapa em linguagem simples sobre ética e convivência: todas as premissas estão à vista, e um computador verifica o que decorre delas.** Comece pela conclusão em 30 segundos, logo abaixo, e continue lendo até onde quiser ([glossário](#glossário) · [ética e religião](RELIGION.pt.md); em inglês: [síntese completa](SYNTHESIS.md) · [precisamos de um Estado?](STATE.md) · [todas as versões](versiones/README.md)).
 
@@ -158,6 +158,7 @@ Cada ponto diz o que foi provado e a razão em poucas palavras. Tudo vale dentro
   - Os dados só apontam um tamanho, mesmo para um único fim, se no mesmo país foram testados os tamanhos vizinhos. O que não foi testado não foi visto.
   - Se as funções do Estado não dependem umas das outras, três coisas podem ser descartadas para todos: deixar de fora uma que ajuda alguém e não força ninguém, manter uma que força alguém e não ajuda ninguém, e escolher uma quando há outra melhor.
   - Um limite só ao gasto não limita o poder, porque o mesmo pode ser feito com ordens ou com dívida.
+- **A quem cabe provar (na dúvida):** quando os fatos não estão provados e errar dói nos dois lados, escolher a opção de partida é uma escolha de valor, não de lógica: até evitar o pior resultado e evitar o maior erro evitável podem escolher opções opostas. Abaixo do teto sem força, manter a proteção vence mesmo para quem põe "não forçar" primeiro. Acima dele, o que já existe não tem privilégio próprio, mas quando mudar e voltar atrás têm custo, a mesma prudência freia tanto criar um Estado sem provas quanto aboli-lo de uma vez se já existe, apontando para testes passo a passo e reversíveis onde as funções possam ser separadas.
 - **Regras locais e regras comuns:** dar a todos direito de veto bloqueia as mudanças. Votar por maioria pode andar em círculos, como mostrou Condorcet: A vence B, B vence C e C vence A. Em eleições reais isso quase nunca acontece. Combinar decisões locais com um piso comum mínimo supera os dois extremos só com duas condições: que do centro seja difícil ver o que acontece em cada lugar e que o piso custe menos que o dano que evita.
 - **Vigiar o vigilante:** se o custo de um abuso se reparte em migalhas entre muita gente, a ninguém compensa agir, enquanto os poucos que ganham se organizam. Mancur Olson explicou isso em 1965. Por isso vigiar precisa sair barato. E os vigilantes independentes precisam ter donos diferentes, para que controlar um não cale todos.
 - **Leis que sobram:** onde cada um vê o que os outros fazem, a moral compartilhada pode bastar. Uma multa fraca pode até piorar as coisas, porque transforma a falta em um preço que se paga. E testar as reformas em pequena escala, com volta atrás, limita os desastres.
@@ -241,9 +242,9 @@ Isto é o que cada palavra significa neste estudo. Algumas têm também outros s
 
 ## Verificação
 
-- **Lean 4:** 605 teoremas totalmente provados em Lean 4.19.0 (com uma versão fixa da Mathlib). Apoiam-se só em axiomas lógicos padrão (`propext`, `Classical.choice` e `Quot.sound`). [`lean/Estudio.lean`](lean/Estudio.lean) reúne os 196 resultados principais.
-- **Python:** 60 programas (só com a biblioteca padrão) que verificam cada modelo finito caso a caso.
-- **Registro:** na última verificação, os 126 comandos terminaram sem erros ([registro](versiones/results_v63.txt)).
+- **Lean 4:** 609 teoremas totalmente provados em Lean 4.19.0 (com uma versão fixa da Mathlib). Apoiam-se só em axiomas lógicos padrão (`propext`, `Classical.choice` e `Quot.sound`). [`lean/Estudio.lean`](lean/Estudio.lean) reúne os 200 resultados principais.
+- **Python:** 61 programas (só com a biblioteca padrão) que verificam cada modelo finito caso a caso.
+- **Registro:** na última verificação, os 128 comandos terminaram sem erros ([registro](versiones/results_v64.txt)).
 
 Para repeti-la, com o [elan](https://lean-lang.org/install/manual/) instalado:
 

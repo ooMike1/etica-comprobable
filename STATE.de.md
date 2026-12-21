@@ -1,14 +1,15 @@
-# Brauchen wir einen Staat? · Wann, welchen und wie groß
+# Brauchen wir einen Staat? · Wann, welchen, wie groß und was tun im Zweifel
 
-**v0.60** · [English](STATE.md) · [Español](STATE.es.md) · [Català](STATE.ca.md) · [中文](STATE.zh.md) · [Français](STATE.fr.md) · **Deutsch** · [日本語](STATE.ja.md)
+**v0.64** · [English](STATE.md) · [Español](STATE.es.md) · [Català](STATE.ca.md) · [中文](STATE.zh.md) · [Français](STATE.fr.md) · **Deutsch** · [日本語](STATE.ja.md)
 
-**Weder die Logik noch die Daten ergeben einen Staat, der für alle der beste ist, aber sie zeigen, wovon die Antwort abhängt und was sich ausschließen lässt.** Diese Seite fasst drei Versionen der [Prüfbaren Ethik](README.de.md) in einer kurzen Antwort zusammen: wann ein Staat nötig ist ([v0.58](versiones/study_v58.md)), welcher ([v0.59](versiones/study_v59.md)) und wie groß ([v0.60](versiones/study_v60.md)). Das Bewiesene gilt innerhalb einfacher Modelle: Der Computer prüft, dass jede Schlussfolgerung aus ihren Prämissen folgt, nicht dass die Prämissen wahr sind.
+**Weder die Logik noch die Daten ergeben einen Staat, der für alle der beste ist, aber sie zeigen, wovon die Antwort abhängt und was sich ausschließen lässt.** Diese Seite fasst vier Versionen der [Prüfbaren Ethik](README.de.md) in einer kurzen Antwort zusammen: wann ein Staat nötig ist ([v0.58](versiones/study_v58.md)), welcher ([v0.59](versiones/study_v59.md)), wie groß ([v0.60](versiones/study_v60.md)) und was zu tun ist, solange die Fakten nicht geklärt sind ([v0.64](versiones/study_v64.md)). Das Bewiesene gilt innerhalb einfacher Modelle: Der Computer prüft, dass jede Schlussfolgerung aus ihren Prämissen folgt, nicht dass die Prämissen wahr sind.
 
 ## Die Antwort in einer Minute
 
 - **Wann:** Soll niemand davon profitieren, anderen zu schaden, ist Zwangsgewalt nur dort nötig, wo freiwillige Mittel mehr Opfer ungeschützt lassen, als die Menschen hinzunehmen bereit sind. Und sicher ist sie nur, wenn sie sich unter Kontrolle halten lässt.
 - **Welcher:** Das hängt davon ab, was an erster Stelle steht: niemanden zu zwingen, alle zu schützen oder ein Minimum zu garantieren. Alle drei Prioritäten akzeptieren einen Staat, der alle schützt, solange niemand gezwungen werden muss, dafür zu zahlen.
 - **Wie groß:** Keine Größe ist für alle die beste, außer wenn alles, was zählt, dieselbe verlangt. Beweisen lässt sich, was auszuschließen ist.
+- **Im Zweifel:** Wenn ein Irrtum auf beiden Seiten schmerzt, ist die Wahl der Ausgangsoption eine Wertentscheidung, keine Frage der Logik. Unterhalb der Obergrenze ohne Zwang gewinnt der Schutz selbst für diejenigen, die „nicht zwingen“ an erste Stelle setzen. Darüber bremst dieselbe Vorsicht bei echten Umstellungskosten sowohl das Schaffen eines Staates ohne Beweis als auch das Abschaffen eines bestehenden auf einen Schlag und spricht für umkehrbare Schritte.
 
 ## Wann ist ein Staat nötig?
 
@@ -45,6 +46,16 @@ Verglichen werden drei. Den **freiwilligen** bezahlt nur, wer will. Der **schüt
 - **Was die Daten sagen:** Von 20 Fragen werden 5 mit Ja und 5 mit Nein beantwortet, und 10 hängen von Bedingungen ab. Im Jahr 2024 gaben hochentwickelte Länder über den Staat zwischen 21 % und 58 % des BIP aus ([eigene Auszählung](versiones/study_v60.md#8-the-evidence-register)). Veröffentlichte Schätzungen der für das Wachstum besten Ausgaben reichen von 10 % bis 37 % ([Coayla 2021](https://ageconsearch.umn.edu/record/334655)).
 - **Was eine Wahl ist:** die Größe innerhalb des Bandes. Eine Abstimmung kann sie wählen, beweist aber nicht, dass sie die beste ist.
 
+## Was tun, solange man es nicht weiß?
+
+Sind die Fakten unbewiesen und schadet ein Irrtum auf beiden Seiten, so ist „solange X nicht bewiesen ist, gilt Y“ keine neutrale Beweisregel mehr.
+
+- **Was bewiesen ist:**
+  - **Unterhalb der Obergrenze ohne Zwang** (`v0.59`) zwingt ein Schutzstaat niemanden und schließt eine etwaige Lücke; er ist daher für jede Werteordnung die beste Ausgangsoption, auch wenn „nicht zwingen“ an erster Stelle steht.
+  - **Oberhalb der Obergrenze** warten strikte Prioritäten nicht auf Beweise: Wer „nicht zwingen“ an erste Stelle setzt, lehnt den Zwangsstaat selbst *nach* dem Beweis einer Lücke ab, und wer Schutz an erste Stelle setzt, hält an ihm fest, bis eine Lücke von null bewiesen ist. Wirklich auf Beweise wartet nur, wer beide Verluste gegeneinander abwägt.
+  - **Ausgangspunkt und Umkehrbarkeit:** Kostete ein Wechsel nichts, hätte das Bestehende keinerlei Vorrecht. Kosten Wechsel und Rücknahme jedoch etwas, so bremst dieselbe Vorsicht (den größten vermeidbaren Fehler zu begrenzen) sowohl das Schaffen von Zwangsgewalt ohne Beweis als auch das Abschaffen eines bestehenden Staates auf einen Schlag — außer dieser richtet bereits genug Schaden an oder versperrt den Ausweg.
+  - **Schrittweise erproben:** Eine trennbare Einheit nach der anderen umkehrbar zurückzunehmen schlägt bei niedrigen oder mittleren Rücknahmekosten sowohl das Beibehalten von allem als auch das Abschaffen auf einmal, überzeugt aber keine strikten Prioritäten und scheitert, wenn zwei Aufgaben nur zusammen wirken.
+
 ## Worauf man sich einigen kann, was auch immer an erster Stelle steht
 
 Menschen, die Verschiedenes an die erste Stelle setzen, können sich dennoch auf Folgendes einigen:
@@ -76,4 +87,5 @@ Die Prüfung jeder Version sagt, was sich ohne jede einzelne Prämisse ändert. 
 - **Wann:** [Studie v0.58](versiones/study_v58.md) · [Prüfung](versiones/audit_v58.md) · [Lean-Beweise](lean/Estudio_v58.lean)
 - **Welcher:** [Studie v0.59](versiones/study_v59.md) · [Prüfung](versiones/audit_v59.md) · [Lean-Beweise](lean/Estudio_v59.lean)
 - **Wie groß:** [Studie v0.60](versiones/study_v60.md) · [Prüfung](versiones/audit_v60.md) · [Lean-Beweise](lean/Estudio_v60.lean)
+- **Im Zweifel:** [Studie v0.64](versiones/study_v64.md) · [Prüfung](versiones/audit_v64.md) · [Lean-Beweise](lean/Estudio_v64.lean)
 - **Die ganze Untersuchung:** [Überblick](README.de.md) · [Synthese](SYNTHESIS.de.md) · [alle Versionen](versiones/README.md)

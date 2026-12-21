@@ -1,6 +1,6 @@
 # Machine-Verified Ethics · Where Logic Ends and Choice Begins
 
-**v0.63** · **English** · [Español](README.es.md) · [Català](README.ca.md) · [中文](README.zh.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [日本語](README.ja.md) · [Português](README.pt.md) · [Русский](README.ru.md) · [हिन्दी](README.hi.md) · [Bahasa Indonesia](README.id.md) · [العربية](README.ar.md) · [Kiswahili](README.sw.md) · [Hausa](README.ha.md) · [አማርኛ](README.am.md)
+**v0.64** · **English** · [Español](README.es.md) · [Català](README.ca.md) · [中文](README.zh.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [日本語](README.ja.md) · [Português](README.pt.md) · [Русский](README.ru.md) · [हिन्दी](README.hi.md) · [Bahasa Indonesia](README.id.md) · [العربية](README.ar.md) · [Kiswahili](README.sw.md) · [Hausa](README.ha.md) · [አማርኛ](README.am.md)
 
 **An open notebook and plain-language map of ethics and living together: every premise is in plain sight, and a computer checks what follows from it.** Start with the 30-second conclusion below and read on as far as you like ([glossary](#glossary) · [full synthesis](SYNTHESIS.md) · [do we need a state?](STATE.md) · [ethics and religion](RELIGION.md) · [all releases](versiones/README.md)).
 
@@ -156,6 +156,7 @@ Each point says what has been proved and the reason in a few words. Everything h
   - Data point to a single size, even for a single aim, only if the neighboring sizes were tried in the same country. What has not been tried has not been seen.
   - If the functions of the State do not depend on one another, three things can be ruled out for everyone: leaving out one that helps someone and forces nobody, keeping one that forces someone and helps nobody, and choosing one when there is a better one.
   - A limit on spending alone does not limit power, because the same thing can be done with orders or with debt.
+- **Who has to prove their case (under doubt):** when facts are not proved and getting it wrong hurts on both sides, choosing the default is a choice of value, not logic—even avoiding the worst outcome and avoiding the largest avoidable mistake can pick opposite defaults. Below the non-coercive ceiling, keeping protection wins even for "not forcing first". Above it, what already exists has no privilege of its own, yet positive switching and reversal costs make the same caution oppose creating a State without proof and oppose abolishing an existing one all at once, pointing instead toward reversible step-by-step tests where functions can be separated.
 - **Local rules and common rules:** giving everyone a veto blocks change. Voting by majority can go around in circles, as Condorcet showed: A beats B, B beats C, and C beats A. In real elections it almost never happens. Combining local decisions with a minimal common floor beats both extremes only on two conditions: that what happens in each place is hard to see from the center, and that the floor costs less than the harm it prevents.
 - **Watching the watcher:** if the cost of an abuse is spread in crumbs among many people, it pays nobody to act, while the few who gain do organize. Mancur Olson explained it in 1965. That is why watching has to be cheap. And independent watchers need different owners, so that controlling one does not silence them all.
 - **Laws that are not needed:** where everyone sees what the others do, shared morality may be enough. A weak fine can even make things worse, because it turns the wrong into a price one pays. And trying reforms on a small scale, with a way back, limits disasters.
@@ -239,9 +240,9 @@ This is what each word means in this study. Some also have other ordinary meanin
 
 ## Verification
 
-- **Lean 4:** 605 theorems fully proved in Lean 4.19.0 (with a pinned version of Mathlib). They rest only on standard logical axioms (`propext`, `Classical.choice`, and `Quot.sound`). [`lean/Estudio.lean`](lean/Estudio.lean) gathers the 196 main results.
-- **Python:** 60 programs (standard library only) that check each finite model case by case.
-- **Log:** in the last check, all 126 commands finished without errors ([log](versiones/results_v63.txt)).
+- **Lean 4:** 609 theorems fully proved in Lean 4.19.0 (with a pinned version of Mathlib). They rest only on standard logical axioms (`propext`, `Classical.choice`, and `Quot.sound`). [`lean/Estudio.lean`](lean/Estudio.lean) gathers the 200 main results.
+- **Python:** 61 programs (standard library only) that check each finite model case by case.
+- **Log:** in the last check, all 128 commands finished without errors ([log](versiones/results_v64.txt)).
 
 To repeat it, with [elan](https://lean-lang.org/install/manual/) installed:
 

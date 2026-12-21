@@ -1,6 +1,6 @@
 # Éthique vérifiable · Où finit la logique et où commence le choix
 
-**v0.63** · [English](README.md) · [Español](README.es.md) · [Català](README.ca.md) · [中文](README.zh.md) · **Français** · [Deutsch](README.de.md) · [日本語](README.ja.md) · [Português](README.pt.md) · [Русский](README.ru.md) · [हिन्दी](README.hi.md) · [Bahasa Indonesia](README.id.md) · [العربية](README.ar.md) · [Kiswahili](README.sw.md) · [Hausa](README.ha.md) · [አማርኛ](README.am.md)
+**v0.64** · [English](README.md) · [Español](README.es.md) · [Català](README.ca.md) · [中文](README.zh.md) · **Français** · [Deutsch](README.de.md) · [日本語](README.ja.md) · [Português](README.pt.md) · [Русский](README.ru.md) · [हिन्दी](README.hi.md) · [Bahasa Indonesia](README.id.md) · [العربية](README.ar.md) · [Kiswahili](README.sw.md) · [Hausa](README.ha.md) · [አማርኛ](README.am.md)
 
 **Un carnet ouvert et une carte en langage clair sur l'éthique et la vie commune : chaque prémisse est visible et un ordinateur vérifie ce qui en découle.** Commencez par la conclusion en 30 secondes, puis poursuivez la lecture aussi loin que vous le souhaitez ([glossaire](#glossaire) · [synthèse complète](SYNTHESIS.fr.md) · [faut-il un État ?](STATE.fr.md) · [éthique et religion](RELIGION.fr.md) · [toutes les versions](versiones/README.md)).
 
@@ -156,6 +156,7 @@ Chaque point dit ce qui a été démontré et la raison en quelques mots. Tout v
   - Les données n'indiquent une seule taille, même pour un seul but, que si les tailles voisines ont été essayées dans le même pays. Ce qui n'a pas été essayé n'a pas été vu.
   - Si les fonctions de l'État ne dépendent pas les unes des autres, trois choses peuvent être écartées pour tous : laisser de côté une fonction qui aide quelqu'un et ne force personne, en garder une qui force quelqu'un et n'aide personne, et en choisir une quand il y en a une meilleure.
   - Une limite aux seules dépenses ne limite pas le pouvoir, car la même chose peut se faire par des ordres ou par de la dette.
+- **À qui revient la charge de la preuve (dans le doute) :** lorsque les faits ne sont pas prouvés et que se tromper fait mal des deux côtés, choisir l'option par défaut relève des valeurs, non de la logique : même limiter le pire résultat et limiter la plus grande erreur évitable peuvent choisir des options opposées. Sous le plafond sans contrainte, garder la protection l'emporte même si « ne pas forcer » passe en premier. Au-dessus, ce qui existe déjà n'a aucun privilège en soi, mais les coûts de changement et de retour arrière font que la même prudence freine à la fois la création d'un État sans preuve et la suppression d'un coup d'un État existant, et oriente vers des essais réversibles étape par étape lorsque les fonctions peuvent être séparées.
 - **Règles locales et règles communes :** donner à tous un droit de veto bloque les changements. Voter à la majorité peut tourner en rond, comme l'a montré Condorcet : A bat B, B bat C et C bat A. Dans les élections réelles, cela n'arrive presque jamais. Combiner des décisions locales et un socle commun minimal fait mieux que les deux extrêmes à deux conditions seulement : que du centre on voie mal ce qui se passe en chaque lieu, et que le socle coûte moins que le dommage qu'il évite.
 - **Surveiller le surveillant :** si le coût d'un abus se répartit en miettes entre beaucoup de gens, personne n'a intérêt à agir, alors que les quelques gagnants, eux, s'organisent. Mancur Olson l'a expliqué en 1965. C'est pourquoi surveiller doit coûter peu. Et les surveillants indépendants doivent avoir des propriétaires différents, pour que contrôler l'un ne les fasse pas tous taire.
 - **Lois superflues :** là où chacun voit ce que font les autres, la morale partagée peut suffire. Une amende faible peut même aggraver les choses, car elle fait de la faute un prix que l'on paie. Et essayer les réformes en petit, avec une marche arrière, limite les désastres.
@@ -239,9 +240,9 @@ Voici ce que chaque mot veut dire dans cette étude. Certains ont aussi d'autres
 
 ## Vérification
 
-- **Lean 4 :** 605 théorèmes entièrement démontrés en Lean 4.19.0 (avec une version fixe de Mathlib). Ils ne s'appuient que sur des axiomes logiques standard (`propext`, `Classical.choice` et `Quot.sound`). [`lean/Estudio.lean`](lean/Estudio.lean) réunit les 196 résultats principaux.
-- **Python :** 60 programmes (bibliothèque standard seulement) qui vérifient chaque modèle fini cas par cas.
-- **Journal :** lors de la dernière vérification, les 126 commandes se sont terminées sans erreur ([journal](versiones/results_v63.txt)).
+- **Lean 4 :** 609 théorèmes entièrement démontrés en Lean 4.19.0 (avec une version fixe de Mathlib). Ils ne s'appuient que sur des axiomes logiques standard (`propext`, `Classical.choice` et `Quot.sound`). [`lean/Estudio.lean`](lean/Estudio.lean) réunit les 200 résultats principaux.
+- **Python :** 61 programmes (bibliothèque standard seulement) qui vérifient chaque modèle fini cas par cas.
+- **Journal :** lors de la dernière vérification, les 128 commandes se sont terminées sans erreur ([journal](versiones/results_v64.txt)).
 
 Pour la reproduire, avec [elan](https://lean-lang.org/install/manual/) installé :
 

@@ -1,14 +1,15 @@
-# ¿Hace falta un Estado? · Cuándo, cuál y de qué tamaño
+# ¿Hace falta un Estado? · Cuándo, cuál, de qué tamaño y qué hacer ante la duda
 
-**v0.60** · [English](STATE.md) · **Español** · [Català](STATE.ca.md) · [中文](STATE.zh.md) · [Français](STATE.fr.md) · [Deutsch](STATE.de.md) · [日本語](STATE.ja.md)
+**v0.64** · [English](STATE.md) · **Español** · [Català](STATE.ca.md) · [中文](STATE.zh.md) · [Français](STATE.fr.md) · [Deutsch](STATE.de.md) · [日本語](STATE.ja.md)
 
-**Ni la lógica ni los datos dan un Estado que sea el mejor para todos, pero sí muestran de qué depende la respuesta y qué se puede descartar.** Esta página une tres entregas de [Ética comprobable](README.es.md) en una respuesta corta: cuándo hace falta un Estado ([v0.58](versiones/study_v58.md)), cuál ([v0.59](versiones/study_v59.md)) y de qué tamaño ([v0.60](versiones/study_v60.md)). Lo demostrado vale dentro de modelos sencillos: el ordenador comprueba que cada conclusión se sigue de sus premisas, no que las premisas sean ciertas.
+**Ni la lógica ni los datos dan un Estado que sea el mejor para todos, pero sí muestran de qué depende la respuesta y qué se puede descartar.** Esta página une cuatro entregas de [Ética comprobable](README.es.md) en una respuesta corta: cuándo hace falta un Estado ([v0.58](versiones/study_v58.md)), cuál ([v0.59](versiones/study_v59.md)), de qué tamaño ([v0.60](versiones/study_v60.md)) y qué hacer mientras los hechos no estén demostrados ([v0.64](versiones/study_v64.md)). Lo demostrado vale dentro de modelos sencillos: el ordenador comprueba que cada conclusión se sigue de sus premisas, no que las premisas sean ciertas.
 
 ## La respuesta en un minuto
 
 - **Cuándo:** si se busca que nadie gane haciendo daño a otro, un poder obligatorio sólo hace falta donde los medios voluntarios dejan más víctimas de las que la gente está dispuesta a aceptar. Y sólo es seguro si se puede mantener bajo control.
 - **Cuál:** depende de qué vaya primero: no forzar a nadie, proteger a todos o garantizar un mínimo. Las tres prioridades aceptan un Estado que proteja a todos mientras no haya que forzar a nadie a pagarlo.
 - **De qué tamaño:** ninguno es el mejor para todos, salvo que todo lo que cuenta quiera el mismo. Lo que se puede demostrar es qué descartar.
+- **Ante la duda:** cuando equivocarse duele en los dos lados, elegir la opción de partida es una elección de valor, no de lógica. Por debajo del techo sin fuerza, mantener la protección gana incluso para quien pone «no forzar» primero. Por encima, si cambiar y dar marcha atrás cuesta, la misma prudencia desaconseja crear un Estado sin pruebas y desaconseja eliminarlo de golpe si ya existe, y apunta a pruebas paso a paso con marcha atrás.
 
 ## ¿Cuándo hace falta un Estado?
 
@@ -45,6 +46,16 @@ Se comparan tres. El **voluntario** sólo lo pagan quienes quieren. El **protect
 - **Qué dicen los datos:** de 20 preguntas, 5 se responden que sí, 5 que no y 10 dependen de las condiciones. En 2024, los países muy desarrollados gastaron a través del Estado entre el 21 % y el 58 % del PIB ([recuento propio](versiones/study_v60.md#8-the-evidence-register)). Las estimaciones publicadas del mejor gasto para crecer van del 10 % al 37 % ([Coayla 2021](https://ageconsearch.umn.edu/record/334655)).
 - **Qué es una elección:** el tamaño dentro de la franja. Una votación puede elegirlo, pero no demuestra que sea el mejor.
 
+## ¿Qué hacer mientras no se sabe?
+
+Cuando los hechos no están probados y equivocarse duele en los dos lados, «mientras no se demuestre X, hacer Y por defecto» deja de ser una regla neutra de lógica.
+
+- **Qué está demostrado:**
+  - **Por debajo del techo sin fuerza** (`v0.59`), mantener un Estado protector no obliga a nadie y cubre el hueco si existe, así que es la mejor opción de partida para todos los valores, incluso si «no forzar» va primero.
+  - **Por encima del techo,** las prioridades absolutas no esperan pruebas: quien pone no forzar primero rechaza el Estado obligatorio incluso *después* de probarse un hueco, y quien pone proteger primero lo mantiene hasta probarse que el hueco es cero. Sólo espera pruebas quien sopesa ambas pérdidas entre sí.
+  - **Punto de partida y marcha atrás:** si cambiar no costara nada, lo que ya existe no tendría privilegio alguno. Cuando cambiar y deshacer un error tienen coste, la misma prudencia (evitar el mayor error evitable) frena tanto crear un poder obligatorio sin pruebas como eliminar de golpe un Estado que ya existe, salvo que cause ya un daño suficiente o esté cerrando la salida.
+  - **Probar paso a paso:** retirar una unidad separable cada vez con marcha atrás supera tanto a mantenerlo todo como a eliminarlo todo de golpe cuando dar marcha atrás es barato o moderado, aunque nunca convence a las prioridades absolutas y falla cuando dos funciones sólo sirven juntas.
+
 ## Lo que se puede compartir, vaya lo que vaya primero
 
 Quienes ponen primero cosas distintas pueden estar de acuerdo en esto:
@@ -76,4 +87,5 @@ La auditoría de cada entrega dice qué cambia sin cada premisa. La [guía para 
 - **Cuándo:** [estudio v0.58](versiones/study_v58.md) · [auditoría](versiones/audit_v58.md) · [demostraciones en Lean](lean/Estudio_v58.lean)
 - **Cuál:** [estudio v0.59](versiones/study_v59.md) · [auditoría](versiones/audit_v59.md) · [demostraciones en Lean](lean/Estudio_v59.lean)
 - **De qué tamaño:** [estudio v0.60](versiones/study_v60.md) · [auditoría](versiones/audit_v60.md) · [demostraciones en Lean](lean/Estudio_v60.lean)
+- **Ante la duda:** [estudio v0.64](versiones/study_v64.md) · [auditoría](versiones/audit_v64.md) · [demostraciones en Lean](lean/Estudio_v64.lean)
 - **Todo el estudio:** [visión general](README.es.md) · [síntesis](SYNTHESIS.es.md) · [todas las entregas](versiones/README.md)

@@ -1,8 +1,8 @@
 # Éthique vérifiable · Synthèse
 
-**v0.63** · [English](SYNTHESIS.md) · [Español](SYNTHESIS.es.md) · [Català](SYNTHESIS.ca.md) · [中文](SYNTHESIS.zh.md) · **Français** · [Deutsch](SYNTHESIS.de.md) · [日本語](SYNTHESIS.ja.md)
+**v0.64** · [English](SYNTHESIS.md) · [Español](SYNTHESIS.es.md) · [Català](SYNTHESIS.ca.md) · [中文](SYNTHESIS.zh.md) · **Français** · [Deutsch](SYNTHESIS.de.md) · [日本語](SYNTHESIS.ja.md)
 
-**Où finit la logique et où commence le choix. État après la v0.63, 16 décembre 2026.**
+**Où finit la logique et où commence le choix. État après la v0.64, 21 décembre 2026.**
 
 Miquel Rodríguez Gámez · [Crédits](README.fr.md#crédits)
 
@@ -308,6 +308,12 @@ La page [Faut-il un État ?](STATE.fr.md) réunit ces trois parties en une répo
 - Si l'on juge ensemble des personnes et des machines qui ont appris à parler par imitation, réussir compte en faveur seulement si les personnes réussissent plus souvent que les machines qui ne ressentent pas, et contre si elles réussissent moins souvent. Ce que le test aide alors à deviner, c'est qui est une personne. Plus l'imitation est bonne, moins il parle en faveur.
 - Réussir ou échouer ne change pas, à soi seul, le soin qui est dû. La prudence envers l'IA actuelle vient de ce qu'on ne peut pas écarter qu'elle ressente, non de ce qu'elle parle bien. Une parole qui n'aurait pas été apprise de ceux qui ressentent compterait, elle, comme un signe.
 
+**À qui revient la charge de la preuve ? Option par défaut, risque des deux côtés et réversibilité ([v0.64](versiones/study_v64.md)) :**
+- Tant que les faits restent ouverts, la logique ne donne une seule option par défaut pour toute valeur que si une option n'aggrave aucun des deux mondes (comme la précaution sans coût de la [v0.18](versiones/estudio_v18.md)). Dès que se tromper fait mal des deux côtés, choisir l'option par défaut relève des valeurs ; même sur une seule échelle, limiter le pire résultat (minimax) et limiter la plus grande erreur évitable (regret minimax) peuvent choisir des options opposées sur le même tableau.
+- Ce qui existe déjà n'a aucun privilège en soi : si changer ne coûtait rien, partir avec ou sans institution donnerait exactement les mêmes pertes. Avec des coûts positifs de changement et de retour arrière, en revanche, la même prudence freine à la fois la création d'un pouvoir contraignant sans preuve et la suppression d'un coup d'un État existant, sauf si celui-ci cause déjà un dommage suffisant ou si attendre ferme la sortie.
+- Essayer de retirer une unité séparable à la fois avec retour arrière fait mieux que tout garder et que tout supprimer d'un coup lorsque le coût de retour est faible (en minimax comme à poids égaux) et lorsqu'il est modéré (en minimax seulement, sans qu'aucune somme pondérée ne le choisisse), est écarté lorsque le retour coûte trop cher, ne convainc jamais les priorités absolues et échoue lorsque deux fonctions ne marchent qu'ensemble ([v0.60](versiones/study_v60.md)).
+- Appliqué à l'État ([STATE.fr.md](STATE.fr.md)) : sous le plafond sans contrainte de la [v0.59](versiones/study_v59.md), garder un État protecteur l'emporte même si « ne pas forcer » passe en premier ; au-dessus, placer « ne pas forcer » en premier rejette l'État contraignant même après qu'un vide a été prouvé, placer la protection en premier le garde jusqu'à preuve d'un vide nul, et seul celui qui met en balance les deux pertes attend vraiment une preuve.
+
 ## 9. L'intuition comme indice
 
 Une intuition ne sert d'indice d'une vérité que si elle vise juste plus souvent là où cette vérité est vraie. Si elle ne jaillit que de l'évolution ou de la culture sans suivre la vérité, elle ne compte pas comme preuve quel que soit le nombre de personnes qui s'accordent. Elle ne sert que si son origine suit la vérité, si elle y répond indépendamment de son origine ou si des sources indépendantes coïncident — et rien de tout cela ne se vérifie en utilisant seulement davantage d'intuitions ([v0.26](versiones/estudio_v26.md)).
@@ -331,6 +337,7 @@ Une intuition ne sert d'indice d'une vérité que si elle vise juste plus souven
 - Quel poids initial accorder à chaque hypothèse sur Dieu et comment lire exactement « bon » face à « meilleur ».
 - Comment choisir entre plusieurs bonnes options à égalité ou qui ne se laissent pas comparer sur une seule échelle, et comment évaluer la proportionnalité d'un dommage collatéral sans mesure unique.
 - Comment justifier la règle-pont consistant à « ne pas contraindre qui n'a pas de devoir » et que faire dans des égalités symétriques lorsque ne pas agir a un coût.
+- Comment estimer les coûts réels de changement et de retour arrière, comment mener des retraits locaux réversibles sans nuire aux voisins et quelles fonctions publiques réelles sont assez séparables pour être essayées une par une ([v0.64](versiones/study_v64.md)).
 - Si une machine peut parler de ce qu'elle ressent sans l'avoir appris de ceux qui ressentent, comment le vérifier, et si ressentir est plus que se comporter d'une certaine manière ([v0.63](versiones/study_v63.md)).
 - Si un coupable mérite autre chose que de réparer ce qu'il a fait ; qui fixe le seuil de ce qui est obligatoire, et comment ; qui juge qu'un dommage est arrêté « dans certaines limites », surtout entre sociétés ; comment mesurer une alternative réelle dans un pays ; et où commence et où finit le soin de qui ne peut pas décider ([v0.62](versiones/study_v62.md)).
 - Si une autre personne, d'autres dictionnaires (le Wikcionario, par exemple, donne bien à *poder* un sens de permission), les mots que le registre ne couvre pas encore (« acceptation », le verbe « forcer ») et les huit autres langues regrouperaient les sens autrement ([v0.61](versiones/study_v61.md)).

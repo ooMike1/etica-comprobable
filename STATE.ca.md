@@ -1,14 +1,15 @@
-# Cal un Estat? · Quan, quin i de quina mida
+# Cal un Estat? · Quan, quin, de quina mida i què fer davant del dubte
 
-**v0.60** · [English](STATE.md) · [Español](STATE.es.md) · **Català** · [中文](STATE.zh.md) · [Français](STATE.fr.md) · [Deutsch](STATE.de.md) · [日本語](STATE.ja.md)
+**v0.64** · [English](STATE.md) · [Español](STATE.es.md) · **Català** · [中文](STATE.zh.md) · [Français](STATE.fr.md) · [Deutsch](STATE.de.md) · [日本語](STATE.ja.md)
 
-**Ni la lògica ni les dades donen un Estat que sigui el millor per a tothom, però sí que mostren de què depèn la resposta i què es pot descartar.** Aquesta pàgina uneix tres lliuraments d'[Ètica comprovable](README.ca.md) en una resposta curta: quan cal un Estat ([v0.58](versiones/study_v58.md)), quin ([v0.59](versiones/study_v59.md)) i de quina mida ([v0.60](versiones/study_v60.md)). El que està demostrat val dins de models senzills: l'ordinador comprova que cada conclusió se segueix de les seves premisses, no que les premisses siguin certes.
+**Ni la lògica ni les dades donen un Estat que sigui el millor per a tothom, però sí que mostren de què depèn la resposta i què es pot descartar.** Aquesta pàgina uneix quatre lliuraments d'[Ètica comprovable](README.ca.md) en una resposta curta: quan cal un Estat ([v0.58](versiones/study_v58.md)), quin ([v0.59](versiones/study_v59.md)), de quina mida ([v0.60](versiones/study_v60.md)) i què fer mentre els fets no estiguin demostrats ([v0.64](versiones/study_v64.md)). El que està demostrat val dins de models senzills: l'ordinador comprova que cada conclusió se segueix de les seves premisses, no que les premisses siguin certes.
 
 ## La resposta en un minut
 
 - **Quan:** si es busca que ningú no guanyi fent mal a un altre, un poder obligatori només cal on els mitjans voluntaris deixen més víctimes de les que la gent està disposada a acceptar. I només és segur si es pot mantenir sota control.
 - **Quin:** depèn de què vagi primer: no forçar ningú, protegir tothom o garantir un mínim. Les tres prioritats accepten un Estat que protegeixi tothom mentre no calgui forçar ningú a pagar-lo.
 - **De quina mida:** cap no és la millor per a tothom, llevat que tot allò que compta vulgui la mateixa. El que es pot demostrar és què descartar.
+- **Davant del dubte:** quan equivocar-se fa mal als dos costats, triar l'opció de partida és una elecció de valor, no de lògica. Per sota del sostre sense força, mantenir la protecció guanya fins i tot per a qui posa «no forçar» primer. Per sobre, si canviar i fer marxa enrere costa, la mateixa prudència frena tant crear un Estat sense proves com eliminar-lo de cop si ja existeix, i apunta a proves pas a pas amb marxa enrere.
 
 ## Quan cal un Estat?
 
@@ -45,6 +46,16 @@ Se'n comparen tres. El **voluntari** només el paguen els qui volen. El **protec
 - **Què diuen les dades:** de 20 preguntes, 5 es responen que sí, 5 que no i 10 depenen de les condicions. El 2024, els països molt desenvolupats van gastar a través de l'Estat entre el 21 % i el 58 % del PIB ([recompte propi](versiones/study_v60.md#8-the-evidence-register)). Les estimacions publicades de la millor despesa per créixer van del 10 % al 37 % ([Coayla 2021](https://ageconsearch.umn.edu/record/334655)).
 - **Què és una elecció:** la mida dins de la franja. Una votació la pot triar, però no demostra que sigui la millor.
 
+## Què fer mentre no se sap?
+
+Quan els fets no estan provats i equivocar-se fa mal als dos costats, «mentre no es demostri X, fer Y per defecte» deixa de ser una regla neutra de lògica.
+
+- **Què està demostrat:**
+  - **Per sota del sostre sense força** (`v0.59`), mantenir un Estat protector no obliga ningú i cobreix el buit si existeix, de manera que és la millor opció de partida per a tots els valors, fins i tot si «no forçar» va primer.
+  - **Per sobre del sostre,** les prioritats absolutes no esperen proves: qui posa no forçar primer rebutja l'Estat obligatori fins i tot *després* de provar-se un buit, i qui posa protegir primer el manté fins a provar-se que el buit és zero. Només espera proves qui sospesa totes dues pèrdues entre si.
+  - **Punt de partida i marxa enrere:** si canviar no costés res, el que ja existeix no tindria cap privilegi. Quan canviar i desfer un error tenen cost, la mateixa prudència (evitar l'error evitable més gran) frena tant crear un poder obligatori sense proves com eliminar de cop un Estat que ja existeix, llevat que ja causi un dany prou gran o estigui tancant la sortida.
+  - **Provar pas a pas:** retirar una unitat separable cada cop amb marxa enrere supera tant mantenir-ho tot com eliminar-ho tot de cop quan fer marxa enrere és barat o moderat, tot i que mai convenç les prioritats absolutes i falla quan dues funcions només serveixen juntes.
+
 ## El que es pot compartir, vagi el que vagi primer
 
 Els qui posen primer coses diferents poden estar d'acord en això:
@@ -76,4 +87,5 @@ L'auditoria de cada lliurament diu què canvia sense cada premissa. La [guia per
 - **Quan:** [estudi v0.58](versiones/study_v58.md) · [auditoria](versiones/audit_v58.md) · [demostracions en Lean](lean/Estudio_v58.lean)
 - **Quin:** [estudi v0.59](versiones/study_v59.md) · [auditoria](versiones/audit_v59.md) · [demostracions en Lean](lean/Estudio_v59.lean)
 - **De quina mida:** [estudi v0.60](versiones/study_v60.md) · [auditoria](versiones/audit_v60.md) · [demostracions en Lean](lean/Estudio_v60.lean)
+- **Davant del dubte:** [estudi v0.64](versiones/study_v64.md) · [auditoria](versiones/audit_v64.md) · [demostracions en Lean](lean/Estudio_v64.lean)
 - **Tot l'estudi:** [visió general](README.ca.md) · [síntesi](SYNTHESIS.ca.md) · [tots els lliuraments](versiones/README.md)

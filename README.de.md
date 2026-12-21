@@ -1,6 +1,6 @@
 # Prüfbare Ethik · Wo Logik endet und Wahl beginnt
 
-**v0.63** · [English](README.md) · [Español](README.es.md) · [Català](README.ca.md) · [中文](README.zh.md) · [Français](README.fr.md) · **Deutsch** · [日本語](README.ja.md) · [Português](README.pt.md) · [Русский](README.ru.md) · [हिन्दी](README.hi.md) · [Bahasa Indonesia](README.id.md) · [العربية](README.ar.md) · [Kiswahili](README.sw.md) · [Hausa](README.ha.md) · [አማርኛ](README.am.md)
+**v0.64** · [English](README.md) · [Español](README.es.md) · [Català](README.ca.md) · [中文](README.zh.md) · [Français](README.fr.md) · **Deutsch** · [日本語](README.ja.md) · [Português](README.pt.md) · [Русский](README.ru.md) · [हिन्दी](README.hi.md) · [Bahasa Indonesia](README.id.md) · [العربية](README.ar.md) · [Kiswahili](README.sw.md) · [Hausa](README.ha.md) · [አማርኛ](README.am.md)
 
 **Ein offenes Notizbuch und eine verständliche Landkarte zu Ethik und Zusammenleben: Alle Prämissen liegen offen, und ein Computer prüft, was aus ihnen folgt.** Am Anfang steht das Fazit in 30 Sekunden; von dort geht es so weit in die Tiefe, wie man möchte ([Glossar](#glossar) · [Gesamtsynthese](SYNTHESIS.de.md) · [Brauchen wir einen Staat?](STATE.de.md) · [Ethik und Religion](RELIGION.de.md) · [alle Versionen](versiones/README.md)).
 
@@ -156,6 +156,7 @@ Jeder Punkt sagt, was bewiesen ist, und nennt in wenigen Worten den Grund. Alles
   - Daten weisen selbst für ein einziges Ziel nur dann auf eine einzige Größe, wenn im selben Land die Nachbargrößen ausprobiert wurden. Was nicht ausprobiert wurde, hat niemand gesehen.
   - Hängen die Aufgaben des Staates nicht voneinander ab, lassen sich drei Dinge für alle ausschließen: eine Aufgabe wegzulassen, die jemandem hilft und niemanden zwingt; eine beizubehalten, die jemanden zwingt und niemandem hilft; und eine zu wählen, wenn es eine bessere gibt.
   - Eine Grenze nur für die Ausgaben begrenzt die Macht nicht, denn dasselbe lässt sich mit Anordnungen oder Schulden tun.
+- **Wer beweisen muss (im Zweifel):** Wenn Fakten nicht bewiesen sind und ein Irrtum auf beiden Seiten schmerzt, ist die Wahl der Ausgangsoption eine Wertentscheidung, keine Frage der Logik — selbst das Vermeiden des schlimmsten Ergebnisses und das Vermeiden des größten vermeidbaren Fehlers können entgegengesetzte Optionen wählen. Unterhalb der Obergrenze ohne Zwang gewinnt der Schutz sogar für „nicht zwingen zuerst“. Darüber hat das Bestehende von sich aus kein Vorrecht, aber positive Umstellungs- und Rücknahmekosten lassen dieselbe Vorsicht sowohl das Schaffen eines Staates ohne Beweis als auch das Abschaffen eines bestehenden auf einen Schlag bremsen und sprechen für umkehrbare Schritte, wo Aufgaben trennbar sind.
 - **Lokale und gemeinsame Regeln:** Allen ein Veto zu geben blockiert Veränderungen. Mehrheitsabstimmungen können im Kreis laufen, wie Condorcet zeigte: A schlägt B, B schlägt C, und C schlägt A. Bei wirklichen Wahlen kommt das fast nie vor. Lokale Entscheidungen mit einem gemeinsamen Mindestfundament zu verbinden ist nur unter zwei Bedingungen besser als beide Extreme: wenn man vom Zentrum aus schlecht sieht, was an jedem Ort geschieht, und wenn das Fundament weniger kostet als der Schaden, den es verhindert.
 - **Den Wächter bewachen:** Verteilen sich die Kosten eines Missbrauchs in Krümeln auf viele Menschen, lohnt es sich für niemanden zu handeln, während sich die wenigen Gewinner sehr wohl organisieren. Das erklärte Mancur Olson 1965. Darum muss Überwachen billig sein. Und unabhängige Wächter brauchen verschiedene Eigentümer, damit nicht alle verstummen, wenn jemand einen von ihnen kontrolliert.
 - **Überflüssige Gesetze:** Wo jeder sieht, was die anderen tun, kann die gemeinsame Moral genügen. Eine schwache Geldstrafe kann es sogar schlimmer machen, denn sie macht aus dem Vergehen einen Preis, den man zahlt. Und Reformen im Kleinen und mit Rückweg zu erproben begrenzt Katastrophen.
@@ -239,9 +240,9 @@ Das bedeutet jedes Wort in dieser Untersuchung. Manche haben daneben andere gew�
 
 ## Überprüfung
 
-- **Lean 4:** 605 vollständig in Lean 4.19.0 bewiesene Theoreme (mit einer festen Version von Mathlib). Sie stützen sich nur auf übliche logische Axiome (`propext`, `Classical.choice` und `Quot.sound`). [`lean/Estudio.lean`](lean/Estudio.lean) versammelt die 196 Hauptergebnisse.
-- **Python:** 60 Programme (nur mit der Standardbibliothek), die jedes endliche Modell Fall für Fall prüfen.
-- **Protokoll:** Bei der letzten Prüfung liefen alle 126 Befehle ohne Fehler durch ([Protokoll](versiones/results_v63.txt)).
+- **Lean 4:** 609 vollständig in Lean 4.19.0 bewiesene Theoreme (mit einer festen Version von Mathlib). Sie stützen sich nur auf übliche logische Axiome (`propext`, `Classical.choice` und `Quot.sound`). [`lean/Estudio.lean`](lean/Estudio.lean) versammelt die 200 Hauptergebnisse.
+- **Python:** 61 Programme (nur mit der Standardbibliothek), die jedes endliche Modell Fall für Fall prüfen.
+- **Protokoll:** Bei der letzten Prüfung liefen alle 128 Befehle ohne Fehler durch ([Protokoll](versiones/results_v64.txt)).
 
 Zum Nachvollziehen mit installiertem [elan](https://lean-lang.org/install/manual/):
 

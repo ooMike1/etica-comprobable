@@ -1,6 +1,6 @@
 # Ɗabi'u da Kwamfuta ke Tabbatarwa · Inda Mantiƙi Ya Ƙare, Zaɓi Ya Fara
 
-**v0.63** · [English](README.md) · [Español](README.es.md) · [Català](README.ca.md) · [中文](README.zh.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [日本語](README.ja.md) · [Português](README.pt.md) · [Русский](README.ru.md) · [हिन्दी](README.hi.md) · [Bahasa Indonesia](README.id.md) · [العربية](README.ar.md) · [Kiswahili](README.sw.md) · **Hausa** · [አማርኛ](README.am.md)
+**v0.64** · [English](README.md) · [Español](README.es.md) · [Català](README.ca.md) · [中文](README.zh.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [日本語](README.ja.md) · [Português](README.pt.md) · [Русский](README.ru.md) · [हिन्दी](README.hi.md) · [Bahasa Indonesia](README.id.md) · [العربية](README.ar.md) · [Kiswahili](README.sw.md) · **Hausa** · [አማርኛ](README.am.md)
 
 **Buɗaɗɗen littafin rubutu da taswira cikin sauƙaƙan harshe game da ɗabi'u da zaman tare: dukkan ginshiƙan a bayyane suke, kuma kwamfuta tana duba abin da ke biyo baya daga gare su.** Fara da sakamakon daƙiƙa 30 da ke ƙasa, sannan ka ci gaba da karatu yadda kake so ([ma'anonin kalmomi](#maanonin-kalmomi) · [ɗabi'u da addini](RELIGION.ha.md); da Turanci: [cikakken taƙaitawa](SYNTHESIS.md) · [shin muna buƙatar gwamnati?](STATE.md) · [dukkan sigogi](versiones/README.md)).
 
@@ -158,6 +158,7 @@ Kowane batu yana faɗin abin da aka tabbatar da dalilinsa a cikin 'yan kalmomi. 
   - Bayanai suna nuna girma ɗaya, ko da don manufa ɗaya, idan kawai an gwada girman da ke maƙwabtaka da shi a ƙasa ɗaya. Abin da ba a gwada ba, ba a gani ba.
   - Idan ayyukan gwamnati ba su dogara da juna ba, za a iya kawar da abubuwa uku ga kowa: barin aikin da ke taimaka wa wani kuma ba ya tilasta wa kowa, ci gaba da aikin da ke tilasta wa wani kuma ba ya taimaka wa kowa, da zaɓar wani aiki alhali akwai wanda ya fi shi.
   - Iyaka kan kashe kuɗi kaɗai ba ta iyakance iko, domin za a iya yin abu ɗaya da umarni ko da bashi.
+- **Wa zai kawo hujja (cikin shakka):** idan ba a tabbatar da gaskiya ba kuma kuskure yana cutar da ɓangarorin biyu, zaɓar abin da za a fara da shi zaɓi ne na ƙima, ba na mantiƙi ba — har guje wa mafi munin sakamako da guje wa mafi girman kuskuren da za a iya kauce wa na iya zaɓar akasin juna. Ƙasa da iyakar da ba ta tilasta wa kowa ba, kiyaye kariya yana rinjaye ko ga wanda ya sa «rashin tilastawa» a gaba. Sama da ita, abin da ke wanzuwa ba shi da wata gata ta kansa, amma tsadar sauyi da komawa baya suna sa irin wannan taka-tsantsan ya hana kafa gwamnati ba tare da hujja ba da kuma soke wadda ke akwai lokaci guda, yana nuna gwaje-gwaje mataki-mataki masu iya komawa baya inda za a iya raba ayyuka.
 - **Ƙa'idodin gida da na gama-gari:** ba wa kowa ikon hawa kujerar na-ƙi yana hana sauyi. Ƙuri'ar rinjaye za ta iya yin ta zagayawa, kamar yadda Condorcet ya nuna: A ya doke B, B ya doke C, C kuma ya doke A. A zaɓuɓɓukan gaske kusan hakan ba ya faruwa. Haɗa shawarwarin gida da ƙaramin tushe na gama-gari yana fin ɓangarorin biyu na ƙarshe ne da sharuɗɗa biyu kawai: ganin abin da ke faruwa a kowane wuri daga cibiya ya kasance da wahala, kuma tushen ya kasance da ƙarancin kuɗi fiye da cutarwar da yake hanawa.
 - **Sa ido kan mai sa ido:** idan aka raba kuɗin cin zarafi kamar ɓurɓushi ga mutane da yawa, ba wanda zai ga ribar ɗaukar mataki, alhali 'yan kaɗan masu cin riba suna shirya kansu. Mancur Olson ya bayyana wannan a 1965. Don haka dole sa ido ya yi arha. Kuma dole masu sa ido masu zaman kansu su kasance da masu mallaka daban-daban, ta yadda sarrafa ɗaya ba zai rufe bakinsu duka ba.
 - **Dokokin da ba a buƙata:** inda kowa ke ganin abin da sauran ke yi, ɗabi'un gama-gari za su iya isa. Ƙaramar tara ma za ta iya ƙara lalata al'amura, domin tana mayar da laifi farashin da ake biya. Kuma gwada gyare-gyare a ƙaramin mataki, tare da hanyar komawa, yana iyakance bala'i.
@@ -241,9 +242,9 @@ Ga abin da kowace kalma take nufi a cikin wannan nazari. Wasu suna da wasu ma'an
 
 ## Tabbatarwa
 
-- **Lean 4:** ƙa'idodi 605 da aka tabbatar gaba ɗaya a Lean 4.19.0 (tare da ƙayyadaddiyar sigar Mathlib). Suna dogara ne kawai da tushen mantiƙi na yau da kullum (`propext`, `Classical.choice` da `Quot.sound`). [`lean/Estudio.lean`](lean/Estudio.lean) yana tattara manyan sakamako 196.
-- **Python:** shirye-shirye 60 (da daidaitaccen ɗakin karatu kawai) da ke duba kowane samfuri mai iyaka, hali bayan hali.
-- **Rajista:** a dubawa ta ƙarshe, dukkan umarni 126 sun ƙare ba tare da kuskure ba ([rajista](versiones/results_v63.txt)).
+- **Lean 4:** ƙa'idodi 609 da aka tabbatar gaba ɗaya a Lean 4.19.0 (tare da ƙayyadaddiyar sigar Mathlib). Suna dogara ne kawai da tushen mantiƙi na yau da kullum (`propext`, `Classical.choice` da `Quot.sound`). [`lean/Estudio.lean`](lean/Estudio.lean) yana tattara manyan sakamako 200.
+- **Python:** shirye-shirye 61 (da daidaitaccen ɗakin karatu kawai) da ke duba kowane samfuri mai iyaka, hali bayan hali.
+- **Rajista:** a dubawa ta ƙarshe, dukkan umarni 128 sun ƙare ba tare da kuskure ba ([rajista](versiones/results_v64.txt)).
 
 Don maimaita ta, bayan shigar da [elan](https://lean-lang.org/install/manual/):
 

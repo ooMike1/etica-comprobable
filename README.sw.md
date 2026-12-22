@@ -1,6 +1,6 @@
 # Maadili Yanayothibitishwa na Kompyuta · Mahali Mantiki Inapoishia na Uchaguzi Unapoanza
 
-**v0.64** · [English](README.md) · [Español](README.es.md) · [Català](README.ca.md) · [中文](README.zh.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [日本語](README.ja.md) · [Português](README.pt.md) · [Русский](README.ru.md) · [हिन्दी](README.hi.md) · [Bahasa Indonesia](README.id.md) · [العربية](README.ar.md) · **Kiswahili** · [Hausa](README.ha.md) · [አማርኛ](README.am.md)
+**v0.65** · [English](README.md) · [Español](README.es.md) · [Català](README.ca.md) · [中文](README.zh.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [日本語](README.ja.md) · [Português](README.pt.md) · [Русский](README.ru.md) · [हिन्दी](README.hi.md) · [Bahasa Indonesia](README.id.md) · [العربية](README.ar.md) · **Kiswahili** · [Hausa](README.ha.md) · [አማርኛ](README.am.md)
 
 **Daftari lililo wazi na ramani kwa lugha rahisi kuhusu maadili na kuishi pamoja: dhana zote zinaonekana, na kompyuta inakagua kinachofuata kutoka kwazo.** Anza na hitimisho la sekunde 30 hapa chini, kisha endelea kusoma kadiri unavyotaka ([faharasa ya maneno](#faharasa-ya-maneno) · [maadili na dini](RELIGION.sw.md); kwa Kiingereza: [muhtasari kamili](SYNTHESIS.md) · [je, tunahitaji dola?](STATE.md) · [matoleo yote](versiones/README.md)).
 
@@ -142,6 +142,7 @@ Kila kipengele kinasema nini kimethibitishwa na sababu yake kwa maneno machache.
 ### 2. Makubaliano, utunzaji, madhara na mapokeo ya dunia
 - **Uhuru na uvumilivu:** Amartya Sen alionyesha mwaka 1970 kwamba kumwacha kila mtu aamue katika nyanja yake mwenyewe kunaweza kuleta matokeo ambayo wote wanayaona mabaya zaidi. Hutokea kila mmoja anapojali kupita kiasi kile ambacho mwingine anafanya na maisha yake. Inatosha mmoja awe mvumilivu, au kilichokubaliwa kitimizwe, ili mgongano uishe.
 - **Utunzaji usiojumlisha watu:** kumtanguliza aliye katika hali mbaya zaidi, bila kufidia madhara ya baadhi kwa manufaa ya wengine, huimarisha ushirikiano, kwa sababu hakuna anayepata faida kwa kumzamisha mwingine. Kwa kuwa anayewatunza wengine naye anahesabiwa, halazimiki kujiangamiza kwa ajili ya asiyerudisha chochote.
+- **Maadili yanayofaa katika jamii huru:** hakuna linalotokana na mantiki pekee, na kulazimisha wema binafsi kwa sheria kunavunja haki. Hata hivyo, maadili saba ya hiari huziba mapengo ambayo sheria pekee huyaacha wazi: huruma husaidia wasioweza kujimudu na kupunguza uhitaji wa nguvu; uaminifu hupanua kinachoweza kugharamiwa bila kumlazimisha yeyote; busara hujaribu hatua zinazoweza kurejeshwa nyuma; uvumilivu huweka hai tofauti za amani; uwajibikaji hulinda rasilimali za pamoja na kurekebisha jeraha la kimaadili; ujasiri wa kiraia huvunja uzembe na mitego ya hofu wakati uangalizi wa mamlaka unapohitajika; na unyenyekevu mbele ya makosa husahihisha makosa bila kufuata kila uvumi. Kila moja hushindwa linapovuka mipaka yake — na kugeuka utawala wa kulazimisha, upendeleo, kuchoka kabisa, kuamini ovyo au kupooza — hivyo kila moja lina eneo salama kati ya upungufu na ziada, na wala maadili wala taasisi haziwezi kuchukua nafasi ya nyingine.
 - **Mfuko usiotuza uzembe:** mfuko wa pamoja hugharamia kile ambacho hakuna aliyeweza kukitabiri. Kama ungelipia uzembe vilevile, kutojali kungekuwa bure. Mwenye kosa asipoweza kulipa leo, mfuko humlipa mwathirika kwanza na mwenye kosa anaendelea kudaiwa.
 - **Mapokeo ya Kichina, ya Kibudha na ya Kiafrika:** pingamizi zake zinaongeza mambo matatu. Vizazi hutunzana bila kudai malipo ya papo hapo, kwa sababu mtoto hawezi kurudisha leo anachopokea. Viumbe wanaohisi hulindwa hata kama hawawezi kufanya makubaliano. Na rasilimali za pamoja zinahitaji mipaka ya pamoja, kwa sababu kikomo cha mtu mmoja peke yake hakiziokoi.
 
@@ -242,9 +243,9 @@ Hii ndiyo maana ya kila neno katika utafiti huu. Baadhi yana pia maana nyingine 
 
 ## Uthibitishaji
 
-- **Lean 4:** nadharia 609 zilizothibitishwa kikamilifu katika Lean 4.19.0 (pamoja na toleo lililowekwa la Mathlib). Zinategemea tu misingi ya kawaida ya kimantiki (`propext`, `Classical.choice` na `Quot.sound`). [`lean/Estudio.lean`](lean/Estudio.lean) inakusanya matokeo makuu 200.
-- **Python:** programu 61 (maktaba ya kawaida pekee) zinazopima kila kielelezo chenye kikomo, hali moja baada ya nyingine.
-- **Kumbukumbu:** katika ukaguzi wa mwisho, amri zote 128 zilikamilika bila makosa ([kumbukumbu](versiones/results_v64.txt)).
+- **Lean 4:** nadharia 614 zilizothibitishwa kikamilifu katika Lean 4.19.0 (pamoja na toleo lililowekwa la Mathlib). Zinategemea tu misingi ya kawaida ya kimantiki (`propext`, `Classical.choice` na `Quot.sound`). [`lean/Estudio.lean`](lean/Estudio.lean) inakusanya matokeo makuu 205.
+- **Python:** programu 62 (maktaba ya kawaida pekee) zinazopima kila kielelezo chenye kikomo, hali moja baada ya nyingine.
+- **Kumbukumbu:** katika ukaguzi wa mwisho, amri zote 130 zilikamilika bila makosa ([kumbukumbu](versiones/results_v65.txt)).
 
 Ili kuurudia, ukiwa umesakinisha [elan](https://lean-lang.org/install/manual/):
 

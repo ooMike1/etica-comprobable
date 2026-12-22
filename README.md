@@ -1,6 +1,6 @@
 # Machine-Verified Ethics · Where Logic Ends and Choice Begins
 
-**v0.64** · **English** · [Español](README.es.md) · [Català](README.ca.md) · [中文](README.zh.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [日本語](README.ja.md) · [Português](README.pt.md) · [Русский](README.ru.md) · [हिन्दी](README.hi.md) · [Bahasa Indonesia](README.id.md) · [العربية](README.ar.md) · [Kiswahili](README.sw.md) · [Hausa](README.ha.md) · [አማርኛ](README.am.md)
+**v0.65** · **English** · [Español](README.es.md) · [Català](README.ca.md) · [中文](README.zh.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [日本語](README.ja.md) · [Português](README.pt.md) · [Русский](README.ru.md) · [हिन्दी](README.hi.md) · [Bahasa Indonesia](README.id.md) · [العربية](README.ar.md) · [Kiswahili](README.sw.md) · [Hausa](README.ha.md) · [አማርኛ](README.am.md)
 
 **An open notebook and plain-language map of ethics and living together: every premise is in plain sight, and a computer checks what follows from it.** Start with the 30-second conclusion below and read on as far as you like ([glossary](#glossary) · [full synthesis](SYNTHESIS.md) · [do we need a state?](STATE.md) · [ethics and religion](RELIGION.md) · [all releases](versiones/README.md)).
 
@@ -140,6 +140,7 @@ Each point says what has been proved and the reason in a few words. Everything h
 ### 2. Agreements, care, harm, and global traditions
 - **Freedom and tolerance:** Amartya Sen showed in 1970 that letting each person decide in their own sphere can lead to an outcome that everyone finds worse. It happens when each one cares too much about what the other does with their life. It is enough for one of them to be tolerant, or for what was agreed to be kept, for the clash to disappear.
 - **Care without adding people up:** putting whoever is worst off first, without making up for the harm of some with the good of others, makes cooperation stable, because nobody gains by sinking another. Since the one who cares also counts, they do not have to ruin themselves for someone who gives nothing back.
+- **Desirable values in an open society:** none of them follows from logic, and forcing personal virtue by law violates justice. Still, seven voluntary values cover gaps that rules alone leave open: compassion helps those who cannot cope and lowers the need for force; honesty widens what can be funded without forcing anyone; prudence tests reversible steps; tolerance keeps peaceful disagreement alive; responsibility sustains shared resources and repairs moral harm; civic courage breaks apathy and fear traps when oversight is at stake; and humility before error corrects mistakes without chasing every rumor. Every one fails if taken past its limits—turning into domination, favoritism, burnout, credulity, or paralysis—so each has a healthy band between too little and too much, and neither virtue nor institutions can replace the other.
 - **A fund that does not reward carelessness:** the shared fund covers what nobody could foresee. If it paid for recklessness in the same way, being careless would be free. When a culprit cannot pay today, the fund advances the money to the victim and the culprit still owes it.
 - **Chinese, Buddhist, and African traditions:** their objections add three things. Generations care for one another without demanding a prompt return, because a child cannot give back today what they receive. Beings that feel are protected even if they cannot make agreements. And shared resources need joint limits, because one person's limit alone does not save them.
 
@@ -240,9 +241,9 @@ This is what each word means in this study. Some also have other ordinary meanin
 
 ## Verification
 
-- **Lean 4:** 609 theorems fully proved in Lean 4.19.0 (with a pinned version of Mathlib). They rest only on standard logical axioms (`propext`, `Classical.choice`, and `Quot.sound`). [`lean/Estudio.lean`](lean/Estudio.lean) gathers the 200 main results.
-- **Python:** 61 programs (standard library only) that check each finite model case by case.
-- **Log:** in the last check, all 128 commands finished without errors ([log](versiones/results_v64.txt)).
+- **Lean 4:** 614 theorems fully proved in Lean 4.19.0 (with a pinned version of Mathlib). They rest only on standard logical axioms (`propext`, `Classical.choice`, and `Quot.sound`). [`lean/Estudio.lean`](lean/Estudio.lean) gathers the 205 main results.
+- **Python:** 62 programs (standard library only) that check each finite model case by case.
+- **Log:** in the last check, all 130 commands finished without errors ([log](versiones/results_v65.txt)).
 
 To repeat it, with [elan](https://lean-lang.org/install/manual/) installed:
 

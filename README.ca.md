@@ -1,6 +1,6 @@
 # Ètica comprovable · On acaba la lògica i comença l'elecció
 
-**v0.64** · [English](README.md) · [Español](README.es.md) · **Català** · [中文](README.zh.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [日本語](README.ja.md) · [Português](README.pt.md) · [Русский](README.ru.md) · [हिन्दी](README.hi.md) · [Bahasa Indonesia](README.id.md) · [العربية](README.ar.md) · [Kiswahili](README.sw.md) · [Hausa](README.ha.md) · [አማርኛ](README.am.md)
+**v0.65** · [English](README.md) · [Español](README.es.md) · **Català** · [中文](README.zh.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [日本語](README.ja.md) · [Português](README.pt.md) · [Русский](README.ru.md) · [हिन्दी](README.hi.md) · [Bahasa Indonesia](README.id.md) · [العربية](README.ar.md) · [Kiswahili](README.sw.md) · [Hausa](README.ha.md) · [አማርኛ](README.am.md)
 
 **Quadern obert i mapa en llenguatge clar sobre ètica i convivència: tots els supòsits són a la vista i un ordinador comprova què se'n segueix.** Comença per la conclusió en 30 segons i continua llegint fins on vulguis ([glossari](#glossari) · [síntesi completa](SYNTHESIS.ca.md) · [cal un Estat?](STATE.ca.md) · [ètica i religió](RELIGION.ca.md) · [tots els lliuraments](versiones/README.md)).
 
@@ -140,6 +140,7 @@ Cada punt diu què s'ha demostrat i la raó en poques paraules. Tot val dins de 
 ### 2. Acords, cura, dany i altres tradicions
 - **Llibertat i tolerància:** Amartya Sen va mostrar el 1970 que deixar que cadascú decideixi en la seva pròpia esfera pot portar a un resultat que tothom veu pitjor. Passa quan a cadascú li importa massa el que fa l'altre amb la seva vida. N'hi ha prou que un sigui tolerant, o que es compleixi el que s'ha pactat, perquè el xoc desaparegui.
 - **Cura sense sumar persones:** posar primer qui està pitjor, sense compensar el dany d'uns amb el bé d'altres, fa estable la cooperació, perquè ningú no guanya enfonsant un altre. Com que qui cuida també compta, no s'ha d'arruïnar per qui no li correspon.
+- **Valors desitjables en una societat oberta:** cap no es dedueix de la lògica, i obligar per llei a tenir virtut personal vulnera la justícia. Tot i així, set valors voluntaris cobreixen buits que les normes soles deixen oberts: la compassió ajuda qui no pot valer-se i redueix la necessitat de força; l'honestedat amplia allò que es pot finançar sense forçar ningú; la prudència prova canvis amb marxa enrere; la tolerància sosté el desacord pacífic; la responsabilitat cuida allò comú i repara el dany moral; la valentia cívica trenca l'apatia i la por quan toca vigilar el poder; i la humilitat davant l'error corregeix fallades sense córrer darrere de qualsevol rumor. Tots fallen si es passen de la ratlla —i acaben en imposició, favoritisme, desgast, credulitat o paràlisi—, així que cadascun té una franja sana entre quedar-se curt i passar-se, i ni els valors ni les institucions no es poden substituir entre si.
 - **Un fons que no premia el descuit:** el fons comú cobreix el que ningú no podia preveure. Si pagués igual les imprudències, descuidar-se sortiria de franc. Quan un culpable no pot pagar avui, el fons avança els diners a la víctima i el culpable els continua devent.
 - **Tradicions xinesa, budista i africana:** les seves objeccions afegeixen tres coses. Les generacions es cuiden les unes a les altres sense exigir que se'ls torni de seguida, perquè un nen no pot tornar avui el que rep. Els éssers que senten estan protegits encara que no puguin fer acords. I els recursos compartits necessiten límits conjunts, perquè el límit d'un de sol no els salva.
 
@@ -240,9 +241,9 @@ Això és el que vol dir cada paraula en aquest estudi. Algunes tenen a més alt
 
 ## Comprovació
 
-- **Lean 4:** 609 teoremes demostrats per complet en Lean 4.19.0 (amb una versió fixa de Mathlib). Es recolzen només en axiomes lògics estàndard (`propext`, `Classical.choice` i `Quot.sound`). [`lean/Estudio.lean`](lean/Estudio.lean) reuneix els 200 resultats principals.
-- **Python:** 61 programes (només amb la biblioteca estàndard) que comproven cada model finit cas per cas.
-- **Registre:** en l'última comprovació, les 128 ordres van acabar sense errors ([registre](versiones/results_v64.txt)).
+- **Lean 4:** 614 teoremes demostrats per complet en Lean 4.19.0 (amb una versió fixa de Mathlib). Es recolzen només en axiomes lògics estàndard (`propext`, `Classical.choice` i `Quot.sound`). [`lean/Estudio.lean`](lean/Estudio.lean) reuneix els 205 resultats principals.
+- **Python:** 62 programes (només amb la biblioteca estàndard) que comproven cada model finit cas per cas.
+- **Registre:** en l'última comprovació, les 130 ordres van acabar sense errors ([registre](versiones/results_v65.txt)).
 
 Per repetir-la, amb [elan](https://lean-lang.org/install/manual/) instal·lat:
 

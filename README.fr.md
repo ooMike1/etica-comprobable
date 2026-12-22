@@ -1,6 +1,6 @@
 # Éthique vérifiable · Où finit la logique et où commence le choix
 
-**v0.64** · [English](README.md) · [Español](README.es.md) · [Català](README.ca.md) · [中文](README.zh.md) · **Français** · [Deutsch](README.de.md) · [日本語](README.ja.md) · [Português](README.pt.md) · [Русский](README.ru.md) · [हिन्दी](README.hi.md) · [Bahasa Indonesia](README.id.md) · [العربية](README.ar.md) · [Kiswahili](README.sw.md) · [Hausa](README.ha.md) · [አማርኛ](README.am.md)
+**v0.65** · [English](README.md) · [Español](README.es.md) · [Català](README.ca.md) · [中文](README.zh.md) · **Français** · [Deutsch](README.de.md) · [日本語](README.ja.md) · [Português](README.pt.md) · [Русский](README.ru.md) · [हिन्दी](README.hi.md) · [Bahasa Indonesia](README.id.md) · [العربية](README.ar.md) · [Kiswahili](README.sw.md) · [Hausa](README.ha.md) · [አማርኛ](README.am.md)
 
 **Un carnet ouvert et une carte en langage clair sur l'éthique et la vie commune : chaque prémisse est visible et un ordinateur vérifie ce qui en découle.** Commencez par la conclusion en 30 secondes, puis poursuivez la lecture aussi loin que vous le souhaitez ([glossaire](#glossaire) · [synthèse complète](SYNTHESIS.fr.md) · [faut-il un État ?](STATE.fr.md) · [éthique et religion](RELIGION.fr.md) · [toutes les versions](versiones/README.md)).
 
@@ -140,6 +140,7 @@ Chaque point dit ce qui a été démontré et la raison en quelques mots. Tout v
 ### 2. Accords, soin, dommage et autres traditions
 - **Liberté et tolérance :** Amartya Sen a montré en 1970 que laisser chacun décider dans sa propre sphère peut mener à un résultat que tous trouvent pire. Cela arrive quand chacun se soucie trop de ce que l'autre fait de sa vie. Il suffit que l'un soit tolérant, ou que l'accord conclu soit respecté, pour que le conflit disparaisse.
 - **Le soin sans additionner les personnes :** faire passer d'abord le plus mal loti, sans compenser le dommage des uns par le bien des autres, rend la coopération stable, car personne ne gagne à couler autrui. Comme celui qui prend soin compte aussi, il n'a pas à se ruiner pour qui ne lui rend rien.
+- **Valeurs souhaitables dans une société ouverte :** aucune ne découle de la logique, et imposer par la loi une vertu personnelle viole la justice. Pourtant, sept valeurs volontaires comblent des vides que les règles seules laissent ouverts : la compassion aide ceux qui ne peuvent s'en sortir seuls et réduit le besoin de force ; l'honnêteté élargit ce qui peut être financé sans forcer personne ; la prudence essaie des étapes réversibles ; la tolérance maintient vivant le désaccord pacifique ; la responsabilité protège les biens communs et répare le dommage moral ; le courage civique brise l'apathie et les pièges de la peur quand il faut surveiller le pouvoir ; et l'humilité face à l'erreur corrige les fautes sans courir après chaque rumeur. Chacune échoue au-delà de ses limites — en tournant à la domination, au favoritisme, à l'épuisement, à la crédulité ou à la paralysie —, si bien que chacune a sa zone saine entre le trop peu et le trop, et que ni les valeurs ni les institutions ne se remplacent.
 - **Un fonds qui ne récompense pas la négligence :** le fonds commun couvre ce que personne ne pouvait prévoir. S'il payait de même les imprudences, la négligence serait gratuite. Quand un coupable ne peut pas payer aujourd'hui, le fonds avance l'argent à la victime et le coupable le doit toujours.
 - **Traditions chinoise, bouddhiste et africaine :** leurs objections ajoutent trois choses. Les générations prennent soin les unes des autres sans exiger un retour rapide, car un enfant ne peut pas rendre aujourd'hui ce qu'il reçoit. Les êtres qui ressentent sont protégés même s'ils ne peuvent pas conclure d'accords. Et les ressources partagées ont besoin de limites communes, car la limite d'un seul ne les sauve pas.
 
@@ -240,9 +241,9 @@ Voici ce que chaque mot veut dire dans cette étude. Certains ont aussi d'autres
 
 ## Vérification
 
-- **Lean 4 :** 609 théorèmes entièrement démontrés en Lean 4.19.0 (avec une version fixe de Mathlib). Ils ne s'appuient que sur des axiomes logiques standard (`propext`, `Classical.choice` et `Quot.sound`). [`lean/Estudio.lean`](lean/Estudio.lean) réunit les 200 résultats principaux.
-- **Python :** 61 programmes (bibliothèque standard seulement) qui vérifient chaque modèle fini cas par cas.
-- **Journal :** lors de la dernière vérification, les 128 commandes se sont terminées sans erreur ([journal](versiones/results_v64.txt)).
+- **Lean 4 :** 614 théorèmes entièrement démontrés en Lean 4.19.0 (avec une version fixe de Mathlib). Ils ne s'appuient que sur des axiomes logiques standard (`propext`, `Classical.choice` et `Quot.sound`). [`lean/Estudio.lean`](lean/Estudio.lean) réunit les 205 résultats principaux.
+- **Python :** 62 programmes (bibliothèque standard seulement) qui vérifient chaque modèle fini cas par cas.
+- **Journal :** lors de la dernière vérification, les 130 commandes se sont terminées sans erreur ([journal](versiones/results_v65.txt)).
 
 Pour la reproduire, avec [elan](https://lean-lang.org/install/manual/) installé :
 

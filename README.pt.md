@@ -1,6 +1,6 @@
 # Ética Verificada por Computador · Onde a Lógica Termina e a Escolha Começa
 
-**v0.64** · [English](README.md) · [Español](README.es.md) · [Català](README.ca.md) · [中文](README.zh.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [日本語](README.ja.md) · **Português** · [Русский](README.ru.md) · [हिन्दी](README.hi.md) · [Bahasa Indonesia](README.id.md) · [العربية](README.ar.md) · [Kiswahili](README.sw.md) · [Hausa](README.ha.md) · [አማርኛ](README.am.md)
+**v0.65** · [English](README.md) · [Español](README.es.md) · [Català](README.ca.md) · [中文](README.zh.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [日本語](README.ja.md) · **Português** · [Русский](README.ru.md) · [हिन्दी](README.hi.md) · [Bahasa Indonesia](README.id.md) · [العربية](README.ar.md) · [Kiswahili](README.sw.md) · [Hausa](README.ha.md) · [አማርኛ](README.am.md)
 
 **Um caderno aberto e um mapa em linguagem simples sobre ética e convivência: todas as premissas estão à vista, e um computador verifica o que decorre delas.** Comece pela conclusão em 30 segundos, logo abaixo, e continue lendo até onde quiser ([glossário](#glossário) · [ética e religião](RELIGION.pt.md); em inglês: [síntese completa](SYNTHESIS.md) · [precisamos de um Estado?](STATE.md) · [todas as versões](versiones/README.md)).
 
@@ -142,6 +142,7 @@ Cada ponto diz o que foi provado e a razão em poucas palavras. Tudo vale dentro
 ### 2. Acordos, cuidado, dano e tradições do mundo
 - **Liberdade e tolerância:** Amartya Sen mostrou em 1970 que deixar cada um decidir em sua própria esfera pode levar a um resultado que todos acham pior. Isso acontece quando cada um se importa demais com o que o outro faz da própria vida. Basta que um seja tolerante, ou que se cumpra o combinado, para que o choque desapareça.
 - **Cuidado sem somar pessoas:** pôr em primeiro lugar quem está pior, sem compensar o dano de uns com o bem de outros, torna estável a cooperação, porque ninguém ganha afundando outra pessoa. Como quem cuida também conta, não precisa se arruinar por quem não retribui.
+- **Valores desejáveis em uma sociedade aberta:** nenhum decorre da lógica, e impor por lei a virtude pessoal viola a justiça. Ainda assim, sete valores voluntários cobrem lacunas que as regras sozinhas deixam abertas: a compaixão ajuda quem não consegue se virar sozinho e reduz a necessidade de força; a honestidade amplia o que pode ser financiado sem forçar ninguém; a prudência testa passos reversíveis; a tolerância mantém vivo o desacordo pacífico; a responsabilidade preserva os recursos comuns e repara o dano moral; a coragem cívica rompe a apatia e o medo quando é preciso vigiar o poder; e a humildade diante do erro corrige falhas sem correr atrás de qualquer boato. Todos falham além de seus limites — virando imposição, favoritismo, esgotamento, credulidade ou paralisia —, de modo que cada um tem uma faixa saudável entre a falta e o excesso, e nem os valores nem as instituições substituem uns aos outros.
 - **Um fundo que não premia o descuido:** o fundo comum cobre o que ninguém podia prever. Se pagasse do mesmo jeito as imprudências, descuidar-se sairia de graça. Quando um culpado não pode pagar hoje, o fundo adianta o dinheiro à vítima e o culpado continua devendo.
 - **Tradições chinesa, budista e africana:** suas objeções acrescentam três coisas. As gerações cuidam umas das outras sem exigir retribuição logo, porque uma criança não pode devolver hoje o que recebe. Os seres que sentem estão protegidos mesmo que não possam fazer acordos. E os recursos compartilhados precisam de limites conjuntos, porque o limite de uma só pessoa não os salva.
 
@@ -242,9 +243,9 @@ Isto é o que cada palavra significa neste estudo. Algumas têm também outros s
 
 ## Verificação
 
-- **Lean 4:** 609 teoremas totalmente provados em Lean 4.19.0 (com uma versão fixa da Mathlib). Apoiam-se só em axiomas lógicos padrão (`propext`, `Classical.choice` e `Quot.sound`). [`lean/Estudio.lean`](lean/Estudio.lean) reúne os 200 resultados principais.
-- **Python:** 61 programas (só com a biblioteca padrão) que verificam cada modelo finito caso a caso.
-- **Registro:** na última verificação, os 128 comandos terminaram sem erros ([registro](versiones/results_v64.txt)).
+- **Lean 4:** 614 teoremas totalmente provados em Lean 4.19.0 (com uma versão fixa da Mathlib). Apoiam-se só em axiomas lógicos padrão (`propext`, `Classical.choice` e `Quot.sound`). [`lean/Estudio.lean`](lean/Estudio.lean) reúne os 205 resultados principais.
+- **Python:** 62 programas (só com a biblioteca padrão) que verificam cada modelo finito caso a caso.
+- **Registro:** na última verificação, os 130 comandos terminaram sem erros ([registro](versiones/results_v65.txt)).
 
 Para repeti-la, com o [elan](https://lean-lang.org/install/manual/) instalado:
 

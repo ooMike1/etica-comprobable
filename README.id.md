@@ -1,6 +1,6 @@
 # Etika yang Diverifikasi Komputer · Di Mana Logika Berakhir dan Pilihan Dimulai
 
-**v0.64** · [English](README.md) · [Español](README.es.md) · [Català](README.ca.md) · [中文](README.zh.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [日本語](README.ja.md) · [Português](README.pt.md) · [Русский](README.ru.md) · [हिन्दी](README.hi.md) · **Bahasa Indonesia** · [العربية](README.ar.md) · [Kiswahili](README.sw.md) · [Hausa](README.ha.md) · [አማርኛ](README.am.md)
+**v0.65** · [English](README.md) · [Español](README.es.md) · [Català](README.ca.md) · [中文](README.zh.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [日本語](README.ja.md) · [Português](README.pt.md) · [Русский](README.ru.md) · [हिन्दी](README.hi.md) · **Bahasa Indonesia** · [العربية](README.ar.md) · [Kiswahili](README.sw.md) · [Hausa](README.ha.md) · [አማርኛ](README.am.md)
 
 **Buku catatan terbuka dan peta berbahasa sederhana tentang etika dan hidup bersama: semua premis diletakkan secara terbuka, dan komputer memeriksa apa yang mengikuti dari premis itu.** Mulailah dari kesimpulan 30 detik di bawah, lalu bacalah sejauh yang Anda mau ([glosarium](#glosarium) · [etika dan agama](RELIGION.id.md); dalam bahasa Inggris: [sintesis lengkap](SYNTHESIS.md) · [apakah kita butuh negara?](STATE.md) · [semua versi](versiones/README.md)).
 
@@ -142,6 +142,7 @@ Setiap pokok mengatakan apa yang telah dibuktikan dan alasannya dalam beberapa k
 ### 2. Kesepakatan, kepedulian, kerugian, dan tradisi dunia
 - **Kebebasan dan toleransi:** Amartya Sen menunjukkan pada 1970 bahwa membiarkan setiap orang memutuskan dalam ranahnya sendiri bisa menghasilkan sesuatu yang dianggap lebih buruk oleh semua. Itu terjadi ketika masing-masing terlalu peduli pada apa yang dilakukan orang lain dengan hidupnya. Cukup salah satu bersikap toleran, atau kesepakatan ditepati, dan benturan itu hilang.
 - **Kepedulian tanpa menjumlahkan orang:** mendahulukan orang yang keadaannya paling buruk, tanpa mengganti kerugian sebagian orang dengan kebaikan orang lain, membuat kerja sama stabil, karena tidak ada yang untung dengan menenggelamkan orang lain. Karena yang peduli juga diperhitungkan, ia tidak harus menghancurkan diri demi orang yang tidak membalas.
+- **Nilai yang diinginkan dalam masyarakat terbuka:** tidak satu pun lahir dari logika semata, dan memaksakan kebajikan pribadi lewat hukum melanggar keadilan. Namun tujuh nilai sukarela menutup celah yang ditinggalkan aturan saja: belas kasih membantu mereka yang tak sanggup bertahan sendiri dan mengurangi kebutuhan akan paksaan; kejujuran memperluas hal yang bisa dibiayai tanpa memaksa siapa pun; kehati-hatian menguji langkah yang bisa dibalikkan; toleransi menjaga perbedaan damai tetap hidup; tanggung jawab menjaga sumber daya bersama dan memulihkan kerugian moral; keberanian warga mematahkan sikap acuh dan jebakan rasa takut saat kekuasaan harus diawasi; serta kerendahan hati di hadapan kesalahan memperbaiki kekeliruan tanpa mengejar setiap desas-desus. Setiap nilai gagal jika melampaui batasnya — berubah menjadi pemaksaan, pilih kasih, kelelahan, sikap mudah percaya, atau kelumpuhan — sehingga masing-masing memiliki rentang sehat antara terlalu kurang dan terlalu berlebihan, dan nilai maupun lembaga tidak dapat saling menggantikan.
 - **Dana yang tidak memberi hadiah pada kelalaian:** dana bersama menutup apa yang tidak bisa diduga siapa pun. Jika ia membayar kecerobohan dengan cara yang sama, lalai menjadi gratis. Ketika orang yang bersalah tidak bisa membayar hari ini, dana itu membayar korban lebih dulu dan yang bersalah tetap berutang.
 - **Tradisi Tiongkok, Buddhis, dan Afrika:** keberatan mereka menambahkan tiga hal. Generasi saling merawat tanpa menuntut balasan segera, karena seorang anak tidak bisa mengembalikan hari ini apa yang diterimanya. Makhluk yang merasa dilindungi walaupun tidak bisa membuat kesepakatan. Dan sumber daya bersama memerlukan batas bersama, karena batas satu orang saja tidak menyelamatkannya.
 
@@ -242,9 +243,9 @@ Inilah arti setiap kata dalam studi ini. Beberapa juga punya arti umum lain, dan
 
 ## Verifikasi
 
-- **Lean 4:** 609 teorema terbukti sepenuhnya dalam Lean 4.19.0 (dengan versi Mathlib yang tetap). Semuanya hanya bersandar pada aksioma logika standar (`propext`, `Classical.choice`, dan `Quot.sound`). [`lean/Estudio.lean`](lean/Estudio.lean) mengumpulkan 200 hasil utama.
-- **Python:** 61 program (hanya dengan pustaka standar) yang memeriksa setiap model terbatas kasus demi kasus.
-- **Catatan:** dalam pemeriksaan terakhir, ke-128 perintah selesai tanpa galat ([catatan](versiones/results_v64.txt)).
+- **Lean 4:** 614 teorema terbukti sepenuhnya dalam Lean 4.19.0 (dengan versi Mathlib yang tetap). Semuanya hanya bersandar pada aksioma logika standar (`propext`, `Classical.choice`, dan `Quot.sound`). [`lean/Estudio.lean`](lean/Estudio.lean) mengumpulkan 205 hasil utama.
+- **Python:** 62 program (hanya dengan pustaka standar) yang memeriksa setiap model terbatas kasus demi kasus.
+- **Catatan:** dalam pemeriksaan terakhir, ke-130 perintah selesai tanpa galat ([catatan](versiones/results_v65.txt)).
 
 Untuk mengulanginya, setelah memasang [elan](https://lean-lang.org/install/manual/):
 

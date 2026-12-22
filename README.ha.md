@@ -1,6 +1,6 @@
 # Ɗabi'u da Kwamfuta ke Tabbatarwa · Inda Mantiƙi Ya Ƙare, Zaɓi Ya Fara
 
-**v0.64** · [English](README.md) · [Español](README.es.md) · [Català](README.ca.md) · [中文](README.zh.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [日本語](README.ja.md) · [Português](README.pt.md) · [Русский](README.ru.md) · [हिन्दी](README.hi.md) · [Bahasa Indonesia](README.id.md) · [العربية](README.ar.md) · [Kiswahili](README.sw.md) · **Hausa** · [አማርኛ](README.am.md)
+**v0.65** · [English](README.md) · [Español](README.es.md) · [Català](README.ca.md) · [中文](README.zh.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [日本語](README.ja.md) · [Português](README.pt.md) · [Русский](README.ru.md) · [हिन्दी](README.hi.md) · [Bahasa Indonesia](README.id.md) · [العربية](README.ar.md) · [Kiswahili](README.sw.md) · **Hausa** · [አማርኛ](README.am.md)
 
 **Buɗaɗɗen littafin rubutu da taswira cikin sauƙaƙan harshe game da ɗabi'u da zaman tare: dukkan ginshiƙan a bayyane suke, kuma kwamfuta tana duba abin da ke biyo baya daga gare su.** Fara da sakamakon daƙiƙa 30 da ke ƙasa, sannan ka ci gaba da karatu yadda kake so ([ma'anonin kalmomi](#maanonin-kalmomi) · [ɗabi'u da addini](RELIGION.ha.md); da Turanci: [cikakken taƙaitawa](SYNTHESIS.md) · [shin muna buƙatar gwamnati?](STATE.md) · [dukkan sigogi](versiones/README.md)).
 
@@ -142,6 +142,7 @@ Kowane batu yana faɗin abin da aka tabbatar da dalilinsa a cikin 'yan kalmomi. 
 ### 2. Yarjejeniyoyi, kulawa, cutarwa da al'adun duniya
 - **'Yanci da haƙuri:** Amartya Sen ya nuna a 1970 cewa barin kowa ya yanke shawara a cikin harkokinsa zai iya kai ga sakamakon da kowa yake ganin ya fi muni. Yana faruwa ne idan kowa ya damu fiye da kima da abin da ɗayan yake yi da rayuwarsa. Ya isa ɗaya ya yi haƙuri, ko a cika abin da aka yarda, karon ya ɓace.
 - **Kulawa ba tare da haɗa mutane wuri ɗaya ba:** fifita wanda ya fi kowa rashin galihu, ba tare da rufe cutarwar wasu da amfanin wasu ba, yana daidaita haɗin kai, domin ba wanda yake cin riba ta nutsar da wani. Tun da mai kulawa shi ma ana lissafa shi, ba dole ya halaka kansa saboda wanda ba ya ramawa ba.
+- **Kyawawan halaye a cikin al'umma mai buɗaɗɗen tsari:** ba wanda ya fito daga mantiƙi kaɗai, kuma tilasta nagartar kai ta doka yana karya adalci. Duk da haka, halaye bakwai na son rai suna rufe giɓin da dokoki kaɗai suke bari a buɗe: jinƙai yana taimaka wa waɗanda ba za su iya rike kansu ba kuma yana rage buƙatar ƙarfi; gaskiya tana faɗaɗa abin da za a iya biya ba tare da tilasta kowa ba; hankali da taka-tsantsan suna gwada matakan da za a iya juyawa baya; haƙuri yana kiyaye saɓani cikin lumana; ɗaukar nauyi yana kiyaye albarkatun gama-gari da gyara cutarwar ɗabi'a; jarumtar ɗan ƙasa tana karya halin ko-in-kula da tsoro lokacin da ya kamata a sa ido kan iko; kuma tawali'u gaban kuskure yana gyara kuskure ba tare da bin kowace jita-jita ba. Kowane ɗaya yana gazawa idan ya wuce iyaka — ya koma tilastawa, son kai, ƙarewar ƙarfi, saurin yarda da komai ko tsayawa cak — saboda haka kowane yana da iyaka mai kyau tsakanin ƙaranci da wuce gona da iri, kuma ba halaye ko hukumomi da za su maye gurbin juna.
 - **Asusun da ba ya ba da lada ga sakaci:** asusun gama-gari yana biyan abin da ba wanda zai iya hasashe. Da zai biya sakaci haka nan, da rashin kula ya zama kyauta. Idan mai laifi ba zai iya biya yau ba, asusun yana biyan wanda aka cutar da farko, kuma bashin yana nan a kan mai laifin.
 - **Al'adun Sinawa, na addinin Buddha da na Afirka:** ƙin yardarsu ya ƙara abubuwa uku. Zuriyoyi suna kula da juna ba tare da neman a mayar musu nan take ba, domin yaro ba zai iya mayar da abin da yake karɓa yau ba. Ana kare halittu masu ji ko da ba za su iya yin yarjejeniya ba. Kuma albarkatun gama-gari suna buƙatar iyakoki na tare, domin iyakar mutum ɗaya ba ta cetonsu.
 
@@ -242,9 +243,9 @@ Ga abin da kowace kalma take nufi a cikin wannan nazari. Wasu suna da wasu ma'an
 
 ## Tabbatarwa
 
-- **Lean 4:** ƙa'idodi 609 da aka tabbatar gaba ɗaya a Lean 4.19.0 (tare da ƙayyadaddiyar sigar Mathlib). Suna dogara ne kawai da tushen mantiƙi na yau da kullum (`propext`, `Classical.choice` da `Quot.sound`). [`lean/Estudio.lean`](lean/Estudio.lean) yana tattara manyan sakamako 200.
-- **Python:** shirye-shirye 61 (da daidaitaccen ɗakin karatu kawai) da ke duba kowane samfuri mai iyaka, hali bayan hali.
-- **Rajista:** a dubawa ta ƙarshe, dukkan umarni 128 sun ƙare ba tare da kuskure ba ([rajista](versiones/results_v64.txt)).
+- **Lean 4:** ƙa'idodi 614 da aka tabbatar gaba ɗaya a Lean 4.19.0 (tare da ƙayyadaddiyar sigar Mathlib). Suna dogara ne kawai da tushen mantiƙi na yau da kullum (`propext`, `Classical.choice` da `Quot.sound`). [`lean/Estudio.lean`](lean/Estudio.lean) yana tattara manyan sakamako 205.
+- **Python:** shirye-shirye 62 (da daidaitaccen ɗakin karatu kawai) da ke duba kowane samfuri mai iyaka, hali bayan hali.
+- **Rajista:** a dubawa ta ƙarshe, dukkan umarni 130 sun ƙare ba tare da kuskure ba ([rajista](versiones/results_v65.txt)).
 
 Don maimaita ta, bayan shigar da [elan](https://lean-lang.org/install/manual/):
 

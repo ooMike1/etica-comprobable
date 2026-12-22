@@ -57,6 +57,7 @@ import Estudio_v61
 import Estudio_v62
 import Estudio_v63
 import Estudio_v64
+import Estudio_v65
 
 -- Ética comprobable · Dónde acaba la lógica y empieza la elección.
 -- Punto de entrada: reúne todas las versiones y consulta los axiomas de los resultados principales.
@@ -342,3 +343,10 @@ import Estudio_v64
 #print axioms Estudio64.punto_de_partida_y_reversion
 #print axioms Estudio64.piloto_frente_a_extremos
 #print axioms Estudio64.el_estado_ante_la_duda
+
+-- Valores deseables en una sociedad abierta: qué logran, dónde fallan y sus límites (v0.65)
+#print axioms Estudio65.compasion_y_sus_limites
+#print axioms Estudio65.valentia_civica_y_control
+#print axioms Estudio65.honestidad_humildad_y_responsabilidad
+#print axioms Estudio65.prudencia_tolerancia_y_equilibrio
+#print axioms Estudio65.valores_en_la_sociedad_abierta

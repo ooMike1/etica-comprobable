@@ -1,6 +1,6 @@
 # Ética comprobable · Dónde acaba la lógica y empieza la elección
 
-**v0.64** · [English](README.md) · **Español** · [Català](README.ca.md) · [中文](README.zh.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [日本語](README.ja.md) · [Português](README.pt.md) · [Русский](README.ru.md) · [हिन्दी](README.hi.md) · [Bahasa Indonesia](README.id.md) · [العربية](README.ar.md) · [Kiswahili](README.sw.md) · [Hausa](README.ha.md) · [አማርኛ](README.am.md)
+**v0.65** · [English](README.md) · **Español** · [Català](README.ca.md) · [中文](README.zh.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [日本語](README.ja.md) · [Português](README.pt.md) · [Русский](README.ru.md) · [हिन्दी](README.hi.md) · [Bahasa Indonesia](README.id.md) · [العربية](README.ar.md) · [Kiswahili](README.sw.md) · [Hausa](README.ha.md) · [አማርኛ](README.am.md)
 
 **Cuaderno abierto y mapa en lenguaje claro sobre ética y convivencia: todos los supuestos están a la vista y un ordenador comprueba qué se sigue de ellos.** Empieza por la conclusión en 30 segundos y sigue leyendo hasta donde quieras ([glosario](#glosario) · [síntesis completa](SYNTHESIS.es.md) · [¿hace falta un Estado?](STATE.es.md) · [ética y religión](RELIGION.es.md) · [todas las entregas](versiones/README.md)).
 
@@ -140,6 +140,7 @@ Cada punto dice qué se ha demostrado y la razón en pocas palabras. Todo vale d
 ### 2. Acuerdos, cuidado, daño y otras tradiciones
 - **Libertad y tolerancia:** Amartya Sen mostró en 1970 que dejar que cada cual decida en su propia esfera puede llevar a un resultado que todos ven peor. Pasa cuando a cada uno le importa demasiado lo que hace el otro con su vida. Basta con que uno sea tolerante, o con que se cumpla lo pactado, para que el choque desaparezca.
 - **Cuidado sin sumar personas:** poner primero a quien está peor, sin compensar el daño de unos con el bien de otros, hace estable la cooperación, porque nadie gana hundiendo a otro. Como quien cuida también cuenta, no tiene que arruinarse por quien no le corresponde.
+- **Valores deseables en una sociedad abierta:** ninguno se deduce de la lógica, y obligar por ley a tener virtud personal vulnera la justicia. Aun así, siete valores voluntarios cubren huecos que las normas solas dejan abiertos: la compasión ayuda a quien no puede valerse y reduce la necesidad de fuerza; la honestidad amplía lo que se puede financiar sin forzar a nadie; la prudencia prueba cambios con marcha atrás; la tolerancia sostiene el desacuerdo pacífico; la responsabilidad cuida lo común y repara el daño moral; la valentía cívica rompe la apatía y el miedo cuando toca vigilar al poder; y la humildad ante el error corrige fallos sin correr detrás de cualquier rumor. Todos fallan si se pasan de la raya —y acaban en imposición, favoritismo, desgaste, credulidad o parálisis—, así que cada uno tiene una franja sana entre quedarse corto y pasarse, y ni los valores ni las instituciones pueden sustituirse entre sí.
 - **Un fondo que no premia el descuido:** el fondo común cubre lo que nadie podía prever. Si pagara igual las imprudencias, descuidarse saldría gratis. Cuando un culpable no puede pagar hoy, el fondo adelanta el dinero a la víctima y el culpable sigue debiéndolo.
 - **Tradiciones china, budista y africana:** sus objeciones añaden tres cosas. Las generaciones se cuidan unas a otras sin exigir que se les devuelva enseguida, porque un niño no puede devolver hoy lo que recibe. Los seres que sienten están protegidos aunque no puedan hacer acuerdos. Y los recursos compartidos necesitan límites conjuntos, porque el límite de uno solo no los salva.
 
@@ -240,9 +241,9 @@ Esto es lo que significa cada palabra en este estudio. Algunas tienen además ot
 
 ## Comprobación
 
-- **Lean 4:** 609 teoremas demostrados por completo en Lean 4.19.0 (con una versión fija de Mathlib). Se apoyan solo en axiomas lógicos estándar (`propext`, `Classical.choice` y `Quot.sound`). [`lean/Estudio.lean`](lean/Estudio.lean) reúne los 200 resultados principales.
-- **Python:** 61 programas (solo con la biblioteca estándar) que comprueban cada modelo finito caso por caso.
-- **Registro:** en la última comprobación, las 128 órdenes terminaron sin errores ([registro](versiones/results_v64.txt)).
+- **Lean 4:** 614 teoremas demostrados por completo en Lean 4.19.0 (con una versión fija de Mathlib). Se apoyan solo en axiomas lógicos estándar (`propext`, `Classical.choice` y `Quot.sound`). [`lean/Estudio.lean`](lean/Estudio.lean) reúne los 205 resultados principales.
+- **Python:** 62 programas (solo con la biblioteca estándar) que comprueban cada modelo finito caso por caso.
+- **Registro:** en la última comprobación, las 130 órdenes terminaron sin errores ([registro](versiones/results_v65.txt)).
 
 Para repetirla, con [elan](https://lean-lang.org/install/manual/) instalado:
 

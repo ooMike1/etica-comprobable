@@ -1,6 +1,6 @@
 # Prüfbare Ethik · Wo Logik endet und Wahl beginnt
 
-**v0.64** · [English](README.md) · [Español](README.es.md) · [Català](README.ca.md) · [中文](README.zh.md) · [Français](README.fr.md) · **Deutsch** · [日本語](README.ja.md) · [Português](README.pt.md) · [Русский](README.ru.md) · [हिन्दी](README.hi.md) · [Bahasa Indonesia](README.id.md) · [العربية](README.ar.md) · [Kiswahili](README.sw.md) · [Hausa](README.ha.md) · [አማርኛ](README.am.md)
+**v0.65** · [English](README.md) · [Español](README.es.md) · [Català](README.ca.md) · [中文](README.zh.md) · [Français](README.fr.md) · **Deutsch** · [日本語](README.ja.md) · [Português](README.pt.md) · [Русский](README.ru.md) · [हिन्दी](README.hi.md) · [Bahasa Indonesia](README.id.md) · [العربية](README.ar.md) · [Kiswahili](README.sw.md) · [Hausa](README.ha.md) · [አማርኛ](README.am.md)
 
 **Ein offenes Notizbuch und eine verständliche Landkarte zu Ethik und Zusammenleben: Alle Prämissen liegen offen, und ein Computer prüft, was aus ihnen folgt.** Am Anfang steht das Fazit in 30 Sekunden; von dort geht es so weit in die Tiefe, wie man möchte ([Glossar](#glossar) · [Gesamtsynthese](SYNTHESIS.de.md) · [Brauchen wir einen Staat?](STATE.de.md) · [Ethik und Religion](RELIGION.de.md) · [alle Versionen](versiones/README.md)).
 
@@ -140,6 +140,7 @@ Jeder Punkt sagt, was bewiesen ist, und nennt in wenigen Worten den Grund. Alles
 ### 2. Verträge, Fürsorge, Schaden und globale Traditionen
 - **Freiheit und Toleranz:** Amartya Sen zeigte 1970: Lässt man jeden in seinem eigenen Bereich entscheiden, kann ein Ergebnis herauskommen, das alle schlechter finden. Das geschieht, wenn es jedem zu wichtig ist, was der andere mit seinem Leben macht. Es genügt, dass einer tolerant ist oder dass das Vereinbarte eingehalten wird, und der Konflikt verschwindet.
 - **Fürsorge, ohne Menschen zusammenzuzählen:** Den am schlechtesten Gestellten voranzustellen, ohne den Schaden der einen mit dem Wohl der anderen zu verrechnen, macht die Zusammenarbeit stabil, denn niemand gewinnt, indem er einen anderen untergehen lässt. Weil auch die sorgende Person zählt, muss sie sich nicht für jemanden ruinieren, der nichts zurückgibt.
+- **Wünschenswerte Werte in einer offenen Gesellschaft:** Keiner folgt aus Logik, und persönliche Tugend per Gesetz zu erzwingen verletzt die Gerechtigkeit. Dennoch schließen sieben freiwillige Werte Lücken, die Regeln allein offenlassen: Mitgefühl hilft denen, die sich nicht selbst helfen können, und verringert den Bedarf an Zwang; Ehrlichkeit vergrößert das, was sich ohne Zwang finanzieren lässt; Umsicht erprobt umkehrbare Schritte; Toleranz hält friedlichen Widerspruch lebendig; Verantwortung erhält gemeinsame Ressourcen und heilt moralischen Schaden; Zivilcourage durchbricht Apathie und Angstfallen, wenn Macht überwacht werden muss; und Demut vor dem Irrtum berichtigt Fehler, ohne jedem Gerücht hinterherzulaufen. Jeder dieser Werte scheitert jenseits seiner Grenzen — und kippt in Bevormundung, Vetternwirtschaft, Erschöpfung, Leichtgläubigkeit oder Lähmung —, sodass jeder einen gesunden Bereich zwischen Zuwenig und Zuviel hat und weder Tugenden noch Institutionen einander ersetzen können.
 - **Ein Fonds, der Leichtsinn nicht belohnt:** Der gemeinsame Fonds deckt, was niemand voraussehen konnte. Zahlte er für Fahrlässigkeit genauso, wäre Leichtsinn kostenlos. Kann ein Schuldiger heute nicht zahlen, streckt der Fonds dem Opfer das Geld vor, und der Schuldige schuldet es weiterhin.
 - **Chinesische, buddhistische und afrikanische Traditionen:** Ihre Einwände fügen drei Dinge hinzu. Die Generationen sorgen füreinander, ohne eine baldige Gegenleistung zu verlangen, denn ein Kind kann heute nicht zurückgeben, was es bekommt. Fühlende Wesen sind geschützt, auch wenn sie keine Vereinbarungen treffen können. Und gemeinsame Ressourcen brauchen gemeinsame Grenzen, denn die Grenze eines Einzelnen rettet sie nicht.
 
@@ -240,9 +241,9 @@ Das bedeutet jedes Wort in dieser Untersuchung. Manche haben daneben andere gew�
 
 ## Überprüfung
 
-- **Lean 4:** 609 vollständig in Lean 4.19.0 bewiesene Theoreme (mit einer festen Version von Mathlib). Sie stützen sich nur auf übliche logische Axiome (`propext`, `Classical.choice` und `Quot.sound`). [`lean/Estudio.lean`](lean/Estudio.lean) versammelt die 200 Hauptergebnisse.
-- **Python:** 61 Programme (nur mit der Standardbibliothek), die jedes endliche Modell Fall für Fall prüfen.
-- **Protokoll:** Bei der letzten Prüfung liefen alle 128 Befehle ohne Fehler durch ([Protokoll](versiones/results_v64.txt)).
+- **Lean 4:** 614 vollständig in Lean 4.19.0 bewiesene Theoreme (mit einer festen Version von Mathlib). Sie stützen sich nur auf übliche logische Axiome (`propext`, `Classical.choice` und `Quot.sound`). [`lean/Estudio.lean`](lean/Estudio.lean) versammelt die 205 Hauptergebnisse.
+- **Python:** 62 Programme (nur mit der Standardbibliothek), die jedes endliche Modell Fall für Fall prüfen.
+- **Protokoll:** Bei der letzten Prüfung liefen alle 130 Befehle ohne Fehler durch ([Protokoll](versiones/results_v65.txt)).
 
 Zum Nachvollziehen mit installiertem [elan](https://lean-lang.org/install/manual/):
 

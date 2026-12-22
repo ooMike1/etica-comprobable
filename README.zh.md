@@ -1,6 +1,6 @@
 # 可验证伦理学 · 逻辑止于何处，选择始于何方
 
-**v0.64** · [English](README.md) · [Español](README.es.md) · [Català](README.ca.md) · **中文** · [Français](README.fr.md) · [Deutsch](README.de.md) · [日本語](README.ja.md) · [Português](README.pt.md) · [Русский](README.ru.md) · [हिन्दी](README.hi.md) · [Bahasa Indonesia](README.id.md) · [العربية](README.ar.md) · [Kiswahili](README.sw.md) · [Hausa](README.ha.md) · [አማርኛ](README.am.md)
+**v0.65** · [English](README.md) · [Español](README.es.md) · [Català](README.ca.md) · **中文** · [Français](README.fr.md) · [Deutsch](README.de.md) · [日本語](README.ja.md) · [Português](README.pt.md) · [Русский](README.ru.md) · [हिन्दी](README.hi.md) · [Bahasa Indonesia](README.id.md) · [العربية](README.ar.md) · [Kiswahili](README.sw.md) · [Hausa](README.ha.md) · [አማርኛ](README.am.md)
 
 **一本公开的笔记，也是一张用日常语言写成的地图，讨论伦理与共同生活：所有前提都摆在明处，由计算机检查从中能推出什么。** 先看下面的 30 秒结论，再按兴趣往下读（[词汇表](#词汇表) · [完整综述](SYNTHESIS.zh.md) · [我们需要国家吗？](STATE.zh.md) · [伦理与宗教](RELIGION.zh.md) · [全部版本](versiones/README.md)）。
 
@@ -140,6 +140,7 @@
 ### 2. 协议、关爱、伤害与世界传统
 - **自由与宽容：** 阿马蒂亚·森在 1970 年说明，让每个人在自己的领域里作决定，可能导致一个大家都觉得更差的结果。当每个人都过分在意别人怎样过自己的生活时，就会这样。只要其中一个人宽容，或者说好的事得到遵守，冲突就会消失。
 - **不把人加总的关爱：** 把处境最差的人放在首位，不用一些人的好处去抵消另一些人的伤害，会让合作变得稳定，因为谁也不能靠拖垮别人获益。关爱别人的人自己也算在内，所以不必为不作回报的人毁掉自己。
+- **开放社会中值得提倡的价值：** 这些价值没有一项能单靠逻辑推出，用法律强迫个人美德也会违背正义。但七项自愿的价值补上了单靠规则留下的缺口：同情心帮助无法自理的人并减少对强制的需要；诚实扩大了不强迫任何人就能筹集的资金；审慎用可逆步骤试行改变；宽容维系和平分歧；责任感守住公共资源并修复道义伤害；公民勇气在监督权力时打破冷漠和恐惧陷阱；面对错误的谦逊在核实失误后纠错而不盲从谣言。每一项走过头都会失灵——变成强加于人、偏私、耗竭、轻信或瘫痪——所以各自在不足与过度之间都有一段健康区间，美德和制度谁也替代不了谁。
 - **不奖励疏忽的基金：** 共同基金覆盖谁也无法预见的事。如果它对鲁莽行为也照样赔付，疏忽就成了免费的。当有过错的人今天付不起时，基金先把钱垫付给受害者，而有过错的人仍然欠着这笔钱。
 - **中国、佛教和非洲的传统：** 它们的反对意见补充了三点。世世代代互相照顾，并不要求马上回报，因为孩子今天还不了自己得到的东西。有感受的存在者即使不能达成协议，也受到保护。共享资源需要共同的限度，因为单独一个人的限度救不了它们。
 
@@ -240,9 +241,9 @@
 
 ## 验证情况
 
-- **Lean 4：** 609 个定理在 Lean 4.19.0 中得到完整证明（使用固定版本的 Mathlib）。它们只依赖标准的逻辑公理（`propext`、`Classical.choice` 和 `Quot.sound`）。[`lean/Estudio.lean`](lean/Estudio.lean) 汇集了 200 个主要结果。
-- **Python：** 61 个程序（只用标准库），逐一检查每个有限模型的各种情形。
-- **日志：** 在最近一次检查中，全部 128 条命令都顺利完成，没有错误（[日志](versiones/results_v64.txt)）。
+- **Lean 4：** 614 个定理在 Lean 4.19.0 中得到完整证明（使用固定版本的 Mathlib）。它们只依赖标准的逻辑公理（`propext`、`Classical.choice` 和 `Quot.sound`）。[`lean/Estudio.lean`](lean/Estudio.lean) 汇集了 205 个主要结果。
+- **Python：** 62 个程序（只用标准库），逐一检查每个有限模型的各种情形。
+- **日志：** 在最近一次检查中，全部 130 条命令都顺利完成，没有错误（[日志](versiones/results_v65.txt)）。
 
 在安装 [elan](https://lean-lang.org/install/manual/) 后，可按如下命令复现：
 
